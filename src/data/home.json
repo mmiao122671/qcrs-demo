@@ -100,11 +100,32 @@
     ],
     "cta": { "label": "Meet Our Team", "to": "/team" }
   },
-  "closingCta": {
-    "eyebrow": "Get Involved",
-    "headline": "Everyone belongs under one roof.",
-    "body": "Whether you are looking for support for yourself or a loved one, considering a career in community living, or wanting to give back — we would love to hear from you.",
-    "primary": { "label": "Contact Us", "to": "/contact" },
-    "secondary": { "label": "Make a Donation", "to": "/donate" }
+  "supportInAction": {
+    "headline": "Your support in action",
+    "cta": { "label": "Support our mission", "to": "/donate" },
+    "stats": [
+      {
+        "icon": "members",
+        "value": "500+",
+        "label": "Members enjoying QCRS's life-changing programs"
+      
+      },
+      {
+        "icon": "communities",
+        "value": "55",
+        "label": "Communities served throughout the Charlottetown area"
+      
+      },
+      {
+        "icon": "hours",
+        "value": "135,066",
+        "label": "Hours of life-enriching QCRS programs enjoyed by members"
+      },
+      {
+        "icon": "employment",
+        "value": "100%",
+        "label": "Satisfaction of Employment members placed in jobs that match their interests"
+      }
+    ]
   }
 }

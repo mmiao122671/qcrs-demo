@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, HeartHandshake, ShieldCheck } from 'lucide-react';
+import { ArrowRight, Clock, FileText, Handshake, ShieldCheck, UsersRound } from 'lucide-react';
 import Hero from '../components/Hero';
 import SEO from '../components/SEO';
 import { ActionLink, DecorativeSun, IconBubble, SectionHeading } from '../components/UI';
@@ -158,22 +158,58 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Closing CTA */}
-      <section className="relative overflow-hidden bg-brand-primary section-pad">
-        <DecorativeSun className="pointer-events-none absolute -bottom-16 -right-10 h-72 w-72 opacity-25" />
-        <div className="container-page relative flex flex-col items-center text-center">
-          <span className="inline-flex h-14 w-14 items-center justify-center rounded-full bg-brand-yellow text-brand-primary">
-            <HeartHandshake className="h-7 w-7" aria-hidden="true" />
-          </span>
-          <p className="eyebrow mt-5 text-brand-yellow">{data.closingCta.eyebrow}</p>
-          <h2 className="mt-3 max-w-2xl text-3xl font-extrabold text-white sm:text-4xl">{data.closingCta.headline}</h2>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/85">{data.closingCta.body}</p>
-          <div className="mt-8 flex flex-wrap justify-center gap-3">
-            <ActionLink to={data.closingCta.primary.to}>{data.closingCta.primary.label}</ActionLink>
-            <ActionLink to={data.closingCta.secondary.to} variant="outline" className="!border-white !text-white hover:!bg-white hover:!text-brand-primary">
-              {data.closingCta.secondary.label}
-            </ActionLink>
+      {/* Your support in action */}
+      <section
+        className="relative overflow-hidden section-pad"
+        style={{ background: 'linear-gradient(115deg, #F0F5FF 0%, #FDFCF9 42%, #FAF0D4 100%)' }}
+      >
+        <div className="container-page relative">
+          <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+            <h2 className="text-3xl font-extrabold leading-tight tracking-tight text-[#013CA6] sm:text-4xl">
+              {data.supportInAction.headline}
+            </h2>
+            <Link
+              to={data.supportInAction.cta.to}
+              className="inline-flex min-h-[38px] items-center justify-center self-start rounded-full bg-brand-yellow px-5 py-2 text-xs font-bold text-[#15233A] shadow-sm transition duration-200 hover:-translate-y-0.5 hover:bg-[#ffd544] hover:shadow-lift sm:self-auto"
+            >
+              {data.supportInAction.cta.label}
+            </Link>
           </div>
+
+          <div className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+            {data.supportInAction.stats.map((stat) => (
+              <div key={stat.value} className="flex flex-col items-center text-center">
+                <span className="inline-flex h-[72px] w-[72px] items-center justify-center rounded-full border border-brand-primary/10 bg-white shadow-sm">
+                  {stat.icon === 'members' && (
+                    <UsersRound className="h-8 w-8 text-[#62A93A]" strokeWidth={1.8} aria-hidden="true" />
+                  )}
+                  {stat.icon === 'communities' && (
+                    <Handshake className="h-8 w-8 text-[#6BB8E8]" strokeWidth={1.8} aria-hidden="true" />
+                  )}
+                  {stat.icon === 'hours' && (
+                    <Clock className="h-8 w-8 text-[#F08C28]" strokeWidth={1.8} aria-hidden="true" />
+                  )}
+                  {stat.icon === 'employment' && (
+                    <span className="relative inline-flex h-8 w-8 items-center justify-center text-[#62A93A]" aria-hidden="true">
+                      <FileText className="absolute right-0 top-0 h-6 w-6" strokeWidth={1.8} />
+                      <Handshake className="absolute bottom-0 left-0 h-5 w-5" strokeWidth={1.8} />
+                    </span>
+                  )}
+                </span>
+                <p className="mt-5 text-[2.75rem] font-extrabold leading-none tracking-tight text-[#15233A]">
+                  {stat.value}
+                </p>
+                <p className="mt-3 max-w-[15rem] text-sm font-extrabold leading-snug text-[#15233A]">
+                  {stat.label}
+                </p>
+                <p className="mt-2 text-[10px] leading-snug text-[#15233A]/60">{stat.source}</p>
+              </div>
+            ))}
+          </div>
+
+          <p className="mt-10 max-w-2xl text-[11px] leading-relaxed text-[#15233A]/70">
+            {data.supportInAction.note}
+          </p>
         </div>
       </section>
     </>
