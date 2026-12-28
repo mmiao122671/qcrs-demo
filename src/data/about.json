@@ -1,0 +1,203 @@
+{
+  "hero": {
+    "eyebrow": "About QCRS",
+    "headline": "Supporting Independence, Belonging & Growth.",
+    "subheadline": "Rooted in Prince Edward Island since 1976, QCRS partners with adults with intellectual disabilities to build lives rich in choice, connection and opportunity.",
+    "image": "/images/about.jpg",
+    "alt": "Three adults smiling together outdoors on a wooden bench at a QCRS outing"
+  },
+  "whoWeAre": {
+    "eyebrow": "Who We Are",
+    "headline": "A community resource built on partnership.",
+    "body": "QCRS Inc. is a not-for-profit organization that has been in operation for nearly 50 years, providing a range of services to adults with intellectual disabilities. We are committed to high quality, person-centred programs and ongoing, integrated support that offers an enriched and positive environment designed to promote growth, independence, inclusion and choice.",
+    "missionLabel": "Our Mission",
+    "mission": "Partnering with persons with intellectual disabilities, their families and the community as a resource committed to individualized living, learning and personal growth.",
+    "programsStatement": "Our programs strive to enrich the lives of our clients, providing person-centred plans that promote self-esteem and well-being; offer continued development and growth; create opportunities for community involvement and integration; and support individuals to be the best they can be.",
+    "valuesHeading": "The values behind our team approach",
+    "valuesIntro": "Each person will receive supports and services through a client-centred team approach which emphasizes:",
+    "values": [
+      { "title": "Accountability", "description": "We take responsibility for the quality, safety and follow-through of the supports we provide." },
+      { "title": "Open Communication", "description": "We listen closely and share information clearly with individuals, families and partners." },
+      { "title": "Positive Attitude", "description": "We approach each day with warmth, encouragement and belief in each person's potential." },
+      { "title": "Quality Service", "description": "We continually improve our programs to meet evolving needs and high standards." },
+      { "title": "Respect", "description": "We honour the dignity, rights and preferences of every individual we support." }
+    ],
+    "personCentred": {
+      "heading": "Our commitment to person-centred planning",
+      "body": "We see each client as an individual person. Each person has the opportunity for growth and shall be encouraged and supported in reaching his or her capacity; each person shall have a voice and shall be heard in the decisions and choices affecting his or her life; each person has the right to expect the supports and services needed to live a healthy, meaningful life; and each person shall be supported in their family relationships, community and friendships."
+    }
+  },
+  "timeline": {
+    "eyebrow": "Our History",
+    "headline": "Nearly five decades of community leadership.",
+    "subheadline": "From a single group home on St. Peters Road to a network of residential and community supports across Prince Edward Island.",
+    "items": [
+      {
+        "year": "1976",
+        "title": "CARS is founded",
+        "description": "The organization begins as Charlottetown Area Residential Services (CARS), opening its first group home on St. Peters Road."
+      },
+      {
+        "year": "1982",
+        "title": "Growing to five homes",
+        "description": "CARS operates five group homes, plus a supervised room-and-board program and an apartment program."
+      },
+      {
+        "year": "1985",
+        "title": "QCRS Inc. is formed",
+        "description": "The Provincial Government assumes operation under the new name QCRS Inc., and services expand with the development of the Alternate Living Program."
+      },
+      {
+        "year": "1988",
+        "title": "Returned to community operation",
+        "description": "A new community board is formed and QCRS Inc. returns to local community governance."
+      },
+      {
+        "year": "Mid-1990s",
+        "title": "Small Options Homes",
+        "description": "A small options program is added, offering intimate homes for up to three residents who benefit from more intensive support."
+      },
+      {
+        "year": "1998",
+        "title": "Community Supports Program",
+        "description": "The Alternate Living Program evolves into the Community Supports Program (CSP), broadening day, employment and community inclusion supports."
+      },
+      {
+        "year": "2000s",
+        "title": "Life Bridge & new homes",
+        "description": "QCRS takes over operation of the Life Bridge housing complex and adds three new small option homes."
+      },
+      {
+        "year": "Today",
+        "title": "Under One Roof",
+        "description": "QCRS continues to grow and adapt, supporting over 130 individuals through residential homes, community programs, respite and associate family partnerships."
+      }
+    ]
+  },
+  "locations": {
+    "eyebrow": "Where We Are",
+    "headline": "Homes and spaces across the community.",
+    "subheadline": "Select an office or residential home to see its photo and details. All residential inquiries are coordinated through our main office.",
+    "defaultImage": "/images/residential.jpg",
+    "defaultAlt": "QCRS residents and staff enjoying an outdoor outing together",
+    "mainOffice": {
+      "id": "main-office",
+      "name": "Main Office",
+      "type": "Administrative office",
+      "address": "39 Maypoint Road, Charlottetown, PE C1E 0H5",
+      "image": "/images/contact.jpg",
+      "alt": "QCRS main office at 39 Maypoint Road in Charlottetown",
+      "details": "Reception, administration and admissions coordination. Phone 902-566-4470 · officeadmin@qcrs.ca"
+    },
+    "csp": {
+      "id": "csp",
+      "name": "Community Supports Program (CSP)",
+      "type": "Day & community supports",
+      "address": "Inquiries via Main Office · 39 Maypoint Road, Charlottetown, PE",
+      "image": "/images/csp.jpg",
+      "alt": "Participants and a support worker taking part in a Community Supports Program activity",
+      "details": "Contact our main office at 902-566-4470 for current CSP location and program hours."
+    },
+    "homes": [
+      {
+        "id": "beach-view",
+        "name": "Beach View",
+        "type": "Group Home",
+        "image": "/images/group-homes.jpg",
+        "alt": "Outdoor view associated with QCRS group home living"
+      },
+      {
+        "id": "pioneer",
+        "name": "Pioneer",
+        "type": "Group Home",
+        "image": "/images/residential.jpg",
+        "alt": "QCRS residents and staff gathered outdoors"
+      },
+      {
+        "id": "lifebridge",
+        "name": "Lifebridge",
+        "type": "Supported Housing",
+        "image": "/images/life-bridge.jpg",
+        "alt": "Life Bridge housing complex associated with QCRS"
+      },
+      {
+        "id": "maypoint",
+        "name": "Maypoint",
+        "type": "Group Home",
+        "image": "/images/gallery-15.jpg",
+        "alt": "Community life photograph associated with QCRS residential homes"
+      },
+      {
+        "id": "mitchell",
+        "name": "Mitchell",
+        "type": "Group Home",
+        "image": "/images/gallery-11.jpg",
+        "alt": "Community life photograph associated with QCRS residential homes"
+      },
+      {
+        "id": "stonington",
+        "name": "Stonington",
+        "type": "Group Home",
+        "image": "/images/gallery-12.jpg",
+        "alt": "Community life photograph associated with QCRS residential homes"
+      },
+      {
+        "id": "woodward",
+        "name": "Woodward",
+        "type": "Group Home",
+        "image": "/images/gallery-13.jpg",
+        "alt": "Community life photograph associated with QCRS residential homes"
+      },
+      {
+        "id": "st-peters",
+        "name": "St. Peter's",
+        "type": "Group Home",
+        "image": "/images/history.jpg",
+        "alt": "Participants smiling together at a QCRS outdoor gathering"
+      },
+      {
+        "id": "macquarrie",
+        "name": "MacQuarrie",
+        "type": "Group Home",
+        "image": "/images/gallery-14.jpg",
+        "alt": "Community life photograph associated with QCRS residential homes"
+      },
+      {
+        "id": "34-parkman",
+        "name": "34 Parkman",
+        "type": "Group Home",
+        "image": "/images/gallery-10.jpg",
+        "alt": "Community life photograph associated with QCRS residential homes"
+      },
+      {
+        "id": "36-parkman",
+        "name": "36 Parkman",
+        "type": "Group Home",
+        "image": "/images/gallery-2.jpg",
+        "alt": "Community life photograph associated with QCRS residential homes"
+      },
+      {
+        "id": "hemlock",
+        "name": "Hemlock",
+        "type": "Small Options Home",
+        "image": "/images/small-options.jpg",
+        "alt": "Small Options home setting associated with QCRS"
+      },
+      {
+        "id": "inkerman",
+        "name": "Inkerman",
+        "type": "Small Options Home",
+        "image": "/images/gallery-17.jpg",
+        "alt": "Community life photograph associated with QCRS residential homes"
+      },
+      {
+        "id": "pioneer-apartment",
+        "name": "Pioneer Apartment",
+        "type": "Independent Living",
+        "image": "/images/independent-apartment.jpg",
+        "alt": "Independent apartment living setting associated with QCRS"
+      }
+    ],
+    "photoNote": "Home photos are representative QCRS community imagery; exact home photographs can be added once approved."
+  }
+}

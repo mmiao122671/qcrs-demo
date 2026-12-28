@@ -1,0 +1,110 @@
+{
+  "hero": {
+    "eyebrow": "Under One Roof · A Community Where Everyone Belongs",
+    "headline": "A Place to Belong. A Community to Grow.",
+    "subheadline": "At Queens County Residential Services, we believe everyone deserves the opportunity to live, learn, grow and participate in their community.",
+    "primaryCta": { "label": "Explore Our Programs", "to": "/programs" },
+    "secondaryCta": { "label": "Join Our Team", "to": "/careers" },
+    "slides": [
+      {
+        "image": "/images/hero-slide-3.jpg",
+        "alt": "A QCRS support worker smiling alongside an adult participant in a warm indoor setting",
+        "position": "center 35%"
+      },
+      {
+        "image": "/images/hero-slide-1.jpg",
+        "alt": "A QCRS team member and an adult participant sharing a laugh during a visit",
+        "position": "center 30%"
+      },
+      {
+        "image": "/images/hero-slide-2.jpg",
+        "alt": "A music therapist playing guitar with an adult participant during a QCRS activity",
+        "position": "center 30%"
+      }
+    ]
+  },
+  "welcome": {
+    "eyebrow": "Welcome to QCRS",
+    "headline": "Support that honours the person, every step of the way.",
+    "body": "For nearly 50 years, Queens County Residential Services Inc. has partnered with adults with intellectual disabilities, their families and the community of Prince Edward Island. We provide person-centred residential and community supports that promote choice, independence, dignity and a genuine sense of belonging.",
+    "pillars": [
+      {
+        "title": "Person-centred support",
+        "description": "Plans built around each individual's strengths, preferences and goals.",
+        "icon": "heart"
+      },
+      {
+        "title": "Individual choice and independence",
+        "description": "Supporting people to make decisions and live as independently as they choose.",
+        "icon": "compass"
+      },
+      {
+        "title": "Community inclusion",
+        "description": "Opening doors to friendships, work, recreation and neighbourhood life.",
+        "icon": "users"
+      },
+      {
+        "title": "Personal growth",
+        "description": "Encouraging lifelong learning, new skills and confidence.",
+        "icon": "sparkles"
+      }
+    ]
+  },
+  "featuredPrograms": {
+    "eyebrow": "Discover Our Programs",
+    "headline": "Two pathways, one shared promise: a meaningful life.",
+    "subheadline": "Whether someone is looking for a home to call their own or support to thrive in the community, we listen first and build a plan together.",
+    "viewAllLabel": "View all 7 programs",
+    "items": [
+      {
+        "title": "Community Supports Program",
+        "kicker": "Live, learn & participate",
+        "description": "Day programs, life-long learning, community access, employment preparation and supported apartment living — shaped around each person's choices.",
+        "image": "/images/csp.jpg",
+        "alt": "QCRS participants and a support worker working together on a creative activity",
+        "to": "/programs#community-supports-program"
+      },
+      {
+        "title": "Residential Programs",
+        "kicker": "A home to call your own",
+        "description": "Group homes, small options homes and Life Bridge housing offering stability, warm support and community connection for adults 18+.",
+        "image": "/images/residential.jpg",
+        "alt": "A group of QCRS residents and staff enjoying an outdoor outing together",
+        "to": "/programs#residential-programs"
+      }
+    ]
+  },
+  "values": {
+    "eyebrow": "Our Values",
+    "headline": "What guides us, in every decision.",
+    "subheadline": "These five commitments shape how we work with individuals, families and one another.",
+    "items": [
+      { "title": "Choice", "description": "Every person has a voice in the decisions and choices affecting their life." },
+      { "title": "Dignity", "description": "We treat every individual with respect, warmth and unconditional positive regard." },
+      { "title": "Independence", "description": "We support people to build skills and confidence to live as fully as they wish." },
+      { "title": "Personal Growth", "description": "Everyone has the opportunity to grow and be supported in reaching their capacity." },
+      { "title": "Community Inclusion", "description": "We nurture family relationships, friendships and belonging in the wider community." }
+    ]
+  },
+  "stories": {
+    "eyebrow": "People at the Centre",
+    "headline": "QCRS is about people, not just programs.",
+    "body": "Behind every support plan is a person with dreams, routines, favourite songs, family ties and a place in this community. This space is reserved for stories and portraits shared with explicit, ongoing consent from the individuals and their families.",
+    "consentNote": "We are currently preparing consent-approved participant stories and portraits for this section. Until then, we invite you to meet the people who make QCRS possible and explore the programs that support them.",
+    "galleryIntro": "A glimpse of community life at QCRS",
+    "gallery": [
+      { "image": "/images/gallery-7.jpg", "alt": "Three people smiling together while apple picking in an orchard" },
+      { "image": "/images/gallery-9.jpg", "alt": "A support worker and an adult participant laughing on a boat dock" },
+      { "image": "/images/gallery-16.jpg", "alt": "A group playing a game together on a grassy field" },
+      { "image": "/images/gallery-4.jpg", "alt": "A participant painting colourful artwork at a table" }
+    ],
+    "cta": { "label": "Meet Our Team", "to": "/team" }
+  },
+  "closingCta": {
+    "eyebrow": "Get Involved",
+    "headline": "Everyone belongs under one roof.",
+    "body": "Whether you are looking for support for yourself or a loved one, considering a career in community living, or wanting to give back — we would love to hear from you.",
+    "primary": { "label": "Contact Us", "to": "/contact" },
+    "secondary": { "label": "Make a Donation", "to": "/donate" }
+  }
+}

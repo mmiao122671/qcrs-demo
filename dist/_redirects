@@ -1,0 +1,30 @@
+# Legacy qcrs.ca WordPress URLs -> new routes (specific rules first)
+/index.php/mission/ /about 301
+/mission/ /about 301
+/aboutus/ /about 301
+/history/ /about#our-history 301
+/board-of-directors/ /team 301
+/our-team/ /team 301
+/gallery/ /#people-at-the-centre 301
+/resources/ /programs 301
+/programadmisson/ /admissions 301
+/admissions/ /admissions 301
+/community-supports-program/ /programs#community-supports-program 301
+/day-program/ /programs#community-supports-program 301
+/residential-programs/ /programs#residential-programs 301
+/group-homes/ /programs#group-homes 301
+/small-options-homes/ /programs#small-options-homes 301
+/life-bridge/ /programs#independent-living-life-bridge 301
+/respite-care/ /programs#respite-care 301
+/associate-family-program/ /programs#associate-family-program 301
+/independent-apartment-search/ /programs#independent-apartment-search-community-housing 301
+/careers/ /careers 301
+/index.php/careers/ /careers 301
+/contact-us/ /contact 301
+/test/make-a-donation/ /donate 301
+/make-a-donation/ /donate 301
+/test/index.php/mission/ /about 301
+/test/index.php/careers/ /careers 301
+
+# SPA fallback so React Router deep links work on Cloudflare Pages
+/* /index.html 200

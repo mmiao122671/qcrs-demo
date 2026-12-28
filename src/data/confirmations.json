@@ -1,0 +1,143 @@
+{
+  "note": "Internal checklist for QCRS staff. Not rendered on the public website. Update or remove each item once verified before launch.",
+  "items": [
+    {
+      "id": "group-home-count",
+      "page": "About Us",
+      "context": "History timeline 'Today' entry",
+      "question": "Confirm the current exact number of group homes (draft references 15 group homes; site text says 'over 130 clients')"
+    },
+    {
+      "id": "adult-age-eligibility",
+      "page": "Admissions",
+      "context": "Who We Support",
+      "question": "Confirm eligibility: adults 18+ with intellectual disabilities and any referral requirements"
+    },
+    {
+      "id": "intake-process",
+      "page": "Admissions",
+      "context": "Step-by-step intake / referral process",
+      "question": "Confirm the exact referral, assessment, approval and placement steps"
+    },
+    {
+      "id": "admissions-documents",
+      "page": "Admissions",
+      "context": "What documents to prepare",
+      "question": "Confirm the required and optional documents for a referral"
+    },
+    {
+      "id": "admissions-contact",
+      "page": "Admissions",
+      "context": "Admissions contact",
+      "question": "Confirm Sarah Weeks (902-629-4425, sweeks@qcrs.ca) as the current admissions/placement contact"
+    },
+    {
+      "id": "admissions-wait-times",
+      "page": "Admissions",
+      "context": "FAQ – wait times",
+      "question": "Confirm current wait times for residential placements, CSP and respite"
+    },
+    {
+      "id": "admissions-home-visits",
+      "page": "Admissions",
+      "context": "FAQ – home visits",
+      "question": "Confirm the home visit / tour policy"
+    },
+    {
+      "id": "admissions-costs",
+      "page": "Admissions",
+      "context": "FAQ – costs",
+      "question": "Confirm program costs, funding and provincial cost-sharing details"
+    },
+    {
+      "id": "leslie-macdougall-assignment",
+      "page": "Our Team",
+      "context": "Program Management",
+      "question": "Confirm Leslie MacDougall's home assignments (existing site lists Mitchell, Maypoint, Stratford & Woodward; brief notes 'Stonington/Stratford')"
+    },
+    {
+      "id": "carrie-ward-contact",
+      "page": "Our Team",
+      "context": "Leadership & Office Team",
+      "question": "Confirm Carrie Ward's role title and direct contact details (currently listed via main office)"
+    },
+    {
+      "id": "staff-portraits",
+      "page": "Our Team",
+      "context": "All team & board cards",
+      "question": "Provide approved staff and board portraits (currently rendered as uniform circular initials avatars)"
+    },
+    {
+      "id": "careers-benefits",
+      "page": "Careers",
+      "context": "Benefits note",
+      "question": "Confirm current benefits, wage ranges and employment terms with HR"
+    },
+    {
+      "id": "careers-apply-email",
+      "page": "Careers",
+      "context": "Apply Now / general application",
+      "question": "Confirm apply@qcrs.ca as the active application inbox"
+    },
+    {
+      "id": "open-positions",
+      "page": "Careers",
+      "context": "jobs.json",
+      "question": "Confirm which positions are currently open and their status (Casual Relief Worker listed from existing site)"
+    },
+    {
+      "id": "office-hours",
+      "page": "Contact Us",
+      "context": "Office hours",
+      "question": "Confirm office hours (Mon–Fri, 8:00 AM–4:00 PM)"
+    },
+    {
+      "id": "contact-endpoint",
+      "page": "Contact Us",
+      "context": "Form submission & spam protection",
+      "question": "Configure Cloudflare Pages Function environment variables (RESEND_API_KEY, CONTACT_TO_EMAIL, CONTACT_FROM_EMAIL, optional TURNSTILE_SECRET_KEY) so real submissions are delivered"
+    },
+    {
+      "id": "contact-data-handling",
+      "page": "Privacy Policy",
+      "context": "Contact form data handling",
+      "question": "Confirm contact form data retention, storage, delivery provider and privacy wording"
+    },
+    {
+      "id": "charitable-registration-number",
+      "page": "Donate",
+      "context": "CanadaHelps giving section",
+      "question": "Confirm QCRS charitable registration number (CRA BN)"
+    },
+    {
+      "id": "participant-stories-consent",
+      "page": "Home",
+      "context": "People at the Centre section",
+      "question": "Confirm consent-approved participant stories and portraits before adding named stories; confirm consent for reusing existing public gallery photos"
+    },
+    {
+      "id": "home-photos",
+      "page": "About Us",
+      "context": "Locations preview panel",
+      "question": "Provide exact photos for each named residential home (currently representative QCRS community imagery)"
+    },
+    {
+      "id": "csp-location",
+      "page": "About Us",
+      "context": "Locations",
+      "question": "Confirm the Community Supports Program physical location and hours (currently inquiries via main office)"
+    },
+    {
+      "id": "social-links",
+      "page": "Footer",
+      "context": "Social media links",
+      "question": "Confirm all active social media accounts (currently Facebook only)"
+    },
+    {
+      "id": "accessibility-statement",
+      "page": "Accessibility",
+      "context": "Conformance statement",
+      "question": "Confirm formal accessibility conformance statement and feedback response timeline"
+    }
+  ]
+}

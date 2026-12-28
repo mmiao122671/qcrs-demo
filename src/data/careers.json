@@ -1,0 +1,91 @@
+{
+  "hero": {
+    "eyebrow": "Careers",
+    "headline": "Your Career Can Make a Difference.",
+    "subheadline": "Join a team dedicated to enriching the lives of individuals in our residential and day programs. At QCRS, the work is meaningful, the team is supportive, and every day offers a chance to make somebody feel like a somebody.",
+    "image": "/images/careers.jpg",
+    "alt": "QCRS community members smiling together",
+    "cta": { "label": "Apply Now", "to": "mailto:apply@qcrs.ca" }
+  },
+  "why": {
+    "eyebrow": "Why Work at QCRS",
+    "headline": "More than a job — a chance to belong.",
+    "items": [
+      {
+        "title": "Meaningful Work",
+        "description": "Make a real, everyday difference in the lives of adults with intellectual disabilities and their families.",
+        "icon": "heart"
+      },
+      {
+        "title": "Supportive Team",
+        "description": "Work alongside colleagues, program managers and coordinators who care deeply and have each other's backs.",
+        "icon": "users"
+      },
+      {
+        "title": "Learning and Training",
+        "description": "Receive relevant training and ongoing guidance to build confidence and skills in person-centred support.",
+        "icon": "book"
+      },
+      {
+        "title": "Opportunities for Growth",
+        "description": "Steady work on a casual, part-time or full-time basis, with room to develop your career over time.",
+        "icon": "trending"
+      }
+    ]
+  },
+  "roles": {
+    "eyebrow": "Role Overviews",
+    "headline": "Where you could make an impact.",
+    "items": [
+      {
+        "title": "Residential Support Workers",
+        "description": "Provide supportive, person-centred care in our group homes, small options homes and Life Bridge — helping residents with daily living, personal care, skills development and community life.",
+        "qualifications": "Preference given to candidates with education in Human Services Programs, Resident Care Worker Programs or Youth Workers Programs. Relevant experience and a caring, dependable attitude are valued."
+      },
+      {
+        "title": "Community Support Workers",
+        "description": "Support participants in the Community Supports Program through day activities, life-long learning, employment preparation, community access and supported apartment living.",
+        "qualifications": "Flexible qualifications — training in human services, community living, recreation or related fields is an asset, along with patience, creativity and a willingness to learn."
+      }
+    ],
+    "qualificationsNote": "Flexible qualifications are welcomed. Preference is given to candidates with education in Human Services Programs, Resident Care Worker Programs, and Youth Workers Programs."
+  },
+  "benefits": {
+    "headline": "What we offer",
+    "body": "We offer competitive wages and salaries, an attractive benefits program, relevant training and opportunity for steady work on a casual, part-time or full-time basis as a Community Living Worker or a Day Program Worker.",
+    "note": "Benefits details to be confirmed with HR."
+  },
+  "jobs": {
+    "eyebrow": "Open Positions",
+    "headline": "Current opportunities.",
+    "subheadline": "Positions are updated as hiring needs change. If you do not see a role listed, we still welcome general applications.",
+    "emptyTitle": "No positions are posted right now",
+    "emptyBody": "We are always glad to hear from caring, dependable people. Send your resume and a short note about your interests to apply@qcrs.ca and we will keep it on file for upcoming openings.",
+    "applyLabel": "Apply via Email",
+    "generalApplyLabel": "Send a General Application",
+    "applyEmail": "apply@qcrs.ca",
+    "applyEmailHref": "mailto:apply@qcrs.ca?subject=Application%20%E2%80%93%20QCRS%20Careers"
+  },
+  "faq": {
+    "eyebrow": "Careers FAQ",
+    "headline": "Questions about working with us.",
+    "items": [
+      {
+        "question": "What qualifications do I need?",
+        "answer": "Preference is given to candidates with education in Human Services Programs, Resident Care Worker Programs, and Youth Workers Programs. We value flexible qualifications, relevant experience and a genuine commitment to person-centred support."
+      },
+      {
+        "question": "Are casual and part-time positions available?",
+        "answer": "Yes. QCRS offers casual, part-time and full-time opportunities, including casual relief work across our residential and day programs."
+      },
+      {
+        "question": "How do I apply?",
+        "answer": "Direct all resumes and inquiries to apply@qcrs.ca, or mail QCRS Inc., 39 Maypoint Road, Charlottetown, PE C1E 0H5. You can also call 902-566-4470 with questions."
+      },
+      {
+        "question": "What training will I receive?",
+        "answer": "We provide relevant training and ongoing support from experienced program managers and coworkers so you can feel prepared and confident in your role."
+      }
+    ]
+  }
+}

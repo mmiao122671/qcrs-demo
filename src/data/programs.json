@@ -1,0 +1,203 @@
+{
+  "hero": {
+    "eyebrow": "Our Programs",
+    "headline": "Programs That Support Individual Choices and Meaningful Lives.",
+    "subheadline": "From a home to call your own to meaningful days in the community, every QCRS program begins with listening to the individual and the people who know them best.",
+    "image": "/images/day-program.jpg",
+    "alt": "Adults participating in a QCRS day program activity"
+  },
+  "residentialIntro": {
+    "id": "residential-programs",
+    "eyebrow": "Residential Programs",
+    "headline": "Stability, social and community involvement, and a home to call their own.",
+    "body": "QCRS Residential Programs offer a home and services designed to enrich the lives of adults, ages 18 and over, with intellectual disabilities. We offer group homes, small options homes and Life Bridge housing — each shaped by person-centred planning, individual preferences and family involvement.",
+    "contact": "Community Placement Coordinator Sarah Weeks · 902-629-4425 · sweeks@qcrs.ca",
+    "image": "/images/residential.jpg",
+    "alt": "QCRS residents and staff smiling together during an outdoor outing"
+  },
+  "programs": [
+    {
+      "id": "community-supports-program",
+      "title": "Community Supports Program",
+      "shortTitle": "CSP",
+      "category": "Day & Community Supports",
+      "tagline": "Life-long learning, community access and meaningful days.",
+      "description": "The Community Supports Program (CSP) offers a wide range of programs and services designed to meet the needs of individuals with intellectual disabilities and their families living in the community. Each individual's strengths, needs and desires are considered, with a menu of training programs offered within the day program or in collaboration with community agencies and partners.",
+      "image": "/images/csp.jpg",
+      "alt": "A support worker and two adult participants working together on an activity in a kitchen setting",
+      "features": [
+        "Services delivered according to each individual's preferences and choices",
+        "Opportunities for community involvement and integration",
+        "Activities that promote self-esteem and overall well-being",
+        "Swimming, bowling, cooking, arts, music and much more",
+        "Employment Preparation Program building practical job skills and experience",
+        "School system outreach to help families prepare for adulthood"
+      ],
+      "details": [
+        "Life-long learning: voluntary, self-motivated pursuit of knowledge that enhances social inclusion, active citizenship, personal development and self-sustainability.",
+        "Non-certificate programs: appreciation of art, nature, music, reading, recreation, sport and other personal interests.",
+        "Community access: concerts, sporting events, theatre, museums and galleries, day trips, libraries and local outings.",
+        "Supported apartment living: individualized support and training in personal finance, meal planning, housekeeping, meal preparation, transit, health and fitness."
+      ],
+      "contact": "Steven Campbell, Program Manager (CSP) · 902-629-8444 · scampbell@qcrs.ca; Lori Barry, Program Coordinator (CSP) · 902-566-5279 · lbarry@qcrs.ca"
+    },
+    {
+      "id": "group-homes",
+      "title": "Group Homes",
+      "shortTitle": "Group Homes",
+      "category": "Residential",
+      "tagline": "A stable home with individualized support.",
+      "description": "This program offers individuals stability, social and community involvement, and a home to call their own. Individualized plans support each resident to reach their daily goals, with 24-hour support and encouragement to participate fully in community life.",
+      "image": "/images/group-homes.jpg",
+      "alt": "Adults and support staff enjoying an outing together in a community setting",
+      "features": [
+        "Each home accommodates 4 – 8 residents",
+        "Support with personal care, skills development and assisted daily activities",
+        "Individualized plans aligned with each resident's goals",
+        "Recreational, employment and community involvement opportunities",
+        "Family involvement and relationship-building encouraged"
+      ],
+      "details": [
+        "Residents are supported to build daily living skills, maintain relationships and take part in activities they choose — from shopping and hobbies to arts, employment and Special Olympics.",
+        "Each individual's decisions are respected and personal preferences are part of activity and care planning.",
+        "Program managers oversee each home and work closely with residents, families and support teams."
+      ],
+      "contact": "Sarah Weeks, Community Placement Coordinator · 902-629-4425 · sweeks@qcrs.ca"
+    },
+    {
+      "id": "small-options-homes",
+      "title": "Small Options Homes",
+      "shortTitle": "Small Options",
+      "category": "Residential",
+      "tagline": "Smaller homes, attentive support.",
+      "description": "Similar to our Group Home Program, Small Options Homes provide a more intimate living setting for individuals who benefit from more intensive support, with a focus on skills development and daily activities.",
+      "image": "/images/small-options.jpg",
+      "alt": "A warm residential setting associated with QCRS Small Options Homes",
+      "features": [
+        "Each home provides housing for up to 3 residents",
+        "Designed for individuals requiring more intensive support",
+        "Skills development and daily activity support",
+        "Person-centred routines and individualized goal planning",
+        "Supported by QCRS program management and residential staff"
+      ],
+      "details": [
+        "The smaller household setting allows for highly individualized routines, close relationships and flexible support tailored to each resident's needs.",
+        "Residents are supported to maintain family and community connections and to participate in recreation and day programs according to their interests."
+      ],
+      "contact": "Sarah Weeks, Community Placement Coordinator · 902-629-4425 · sweeks@qcrs.ca"
+    },
+    {
+      "id": "independent-living-life-bridge",
+      "title": "Independent Living & Life Bridge",
+      "shortTitle": "Life Bridge",
+      "category": "Residential · Independent Living",
+      "tagline": "Step-by-step toward a more independent lifestyle.",
+      "description": "Life Bridge is a fully equipped housing complex with up to 7 units providing supervised support for high functioning adults with intellectual disabilities. Each two-bedroom unit is shared between two tenants, with a shared full kitchen, common dining area and living room that bring neighbours together.",
+      "image": "/images/life-bridge.jpg",
+      "alt": "Life Bridge supervised housing complex associated with QCRS",
+      "features": [
+        "Up to 7 supervised apartment-style units",
+        "Two bedrooms, bathroom and kitchenette per unit, shared by two tenants",
+        "Shared full kitchen, dining area and living room",
+        "Tenants share meal planning, cooking, cleaning and chores",
+        "Person-Centered Plans providing life skills and employment training"
+      ],
+      "details": [
+        "Life Bridge gives tenants the chance to prepare a healthy supper together, build routines and enjoy a genuine sense of community while developing greater independence.",
+        "Supports are flexible and focus on life skills, employment readiness and a secure, independent lifestyle."
+      ],
+      "contact": "Sarah Weeks, Community Placement Coordinator · 902-629-4425 · sweeks@qcrs.ca"
+    },
+    {
+      "id": "respite-care",
+      "title": "Respite Care",
+      "shortTitle": "Respite Care",
+      "category": "Short-Term Support",
+      "tagline": "A safe place to stay, and support for caregivers.",
+      "description": "Caring for an adult family member with an intellectual disability is a demanding job, and no one can do it alone. QCRS offers a 24-hour-a-day staffed respite program providing a secure home environment during a planned respite period. Respite may also be used as an acclimation process for a prospective resident.",
+      "image": "/images/respite.jpg",
+      "alt": "A QCRS support setting for short-term respite care",
+      "features": [
+        "24-hour-a-day staffed program",
+        "Assessment and placement coordination through our Community Placement Coordinator",
+        "Can be used as an acclimation process before a permanent placement",
+        "Offered through residential programs or the Associate Family Program",
+        "High demand and limited availability — early inquiries encouraged"
+      ],
+      "details": [
+        "The Community Placement Coordinator works with families to assess needs and identify appropriate respite options within our residential homes or associate family network.",
+        "Because respite beds are in high demand and availability is limited, we encourage contacting us as early as possible to discuss timing and options."
+      ],
+      "contact": "Sarah Weeks, Community Placement Coordinator · 902-629-4425 · sweeks@qcrs.ca"
+    },
+    {
+      "id": "associate-family-program",
+      "title": "Associate Family Program",
+      "shortTitle": "Associate Family",
+      "category": "Family Partnership",
+      "tagline": "Opening a home, and a circle of support.",
+      "description": "For the right individual(s), becoming an associate family to an adult with an intellectual disability can fill a life with joy. Individuals, families and couples can open their home to provide a warm, home-like family atmosphere while enhancing community involvement and inclusion.",
+      "image": "/images/associate-family.jpg",
+      "alt": "A warm family atmosphere associated with the QCRS Associate Family Program",
+      "features": [
+        "A nurturing, supportive and safe home environment",
+        "Compensation established through the province's Financial Assistance Program and Accessibility Support Program, according to eligibility and rates",
+        "Ongoing monitoring, follow-up visits, outreach and support from QCRS coordinators",
+        "Guidance throughout the transition to a positive, home-like environment"
+      ],
+      "details": [
+        "Associate families are carefully matched and supported by our Community Placement Coordinators, who remain involved through regular follow-up visits and outreach.",
+        "Monitoring helps ensure questions and concerns are addressed early and that the placement remains a positive experience for everyone involved."
+      ],
+      "contact": "Sarah Weeks, Community Placement Coordinator · 902-629-4425 · sweeks@qcrs.ca"
+    },
+    {
+      "id": "independent-apartment-search-community-housing",
+      "title": "Independent Apartment Search & Community Housing",
+      "shortTitle": "Community Housing",
+      "category": "Housing Support",
+      "tagline": "Finding the right place to call home.",
+      "description": "We can help with finding suitable, independent housing for individuals. Our Community Placement Coordinator helps navigate and connect to key community resources, with the individual and family involved as essential partners in determining the best housing options.",
+      "image": "/images/independent-apartment.jpg",
+      "alt": "Independent apartment setting associated with QCRS community housing supports",
+      "features": [
+        "Guidance from our Community Placement Coordinator",
+        "Connections to community housing resources and partners",
+        "Individual and family participation in every decision",
+        "Options for independent and supported apartment living",
+        "Linkage to life-skills training through CSP where helpful"
+      ],
+      "details": [
+        "Finding a home is about more than a lease. We work alongside the individual and family to consider location, affordability, support needs and the level of independence desired.",
+        "Where appropriate, CSP can provide individualized training in personal finance, meal planning, housekeeping, transit and other skills for apartment living."
+      ],
+      "contact": "Sarah Weeks, Community Placement Coordinator · 902-629-4425 · sweeks@qcrs.ca"
+    }
+  ],
+  "faq": {
+    "eyebrow": "Program Questions",
+    "headline": "Frequently asked questions.",
+    "items": [
+      {
+        "question": "Who is eligible for QCRS programs?",
+        "answer": "QCRS programs serve adults with intellectual disabilities. Our Residential Programs are designed for adults ages 18 and over. Each referral is reviewed individually through an assessment and planning process to determine the right supports."
+      },
+      {
+        "question": "How do we start the referral process?",
+        "answer": "Contact our Community Placement Coordinator, Sarah Weeks, at 902-629-4425 or our main office at 902-566-4470. We will talk through your goals, arrange an assessment and planning session, and help identify the most suitable program."
+      },
+      {
+        "question": "Can someone use respite care before moving into a home?",
+        "answer": "Yes. Respite may be used as an acclimation process for a prospective resident. Availability is limited due to high demand, so please inquire early."
+      },
+      {
+        "question": "Are families involved in planning?",
+        "answer": "Absolutely. Every client receives a case planning session with our team and the individual's family, guardian and/or caregiver. Family involvement is encouraged across all residential and community programs."
+      },
+      {
+        "question": "How can I become an Associate Family?",
+        "answer": "Reach out to our Community Placement Coordinator at 902-629-4425. We will discuss the role, the matching process, compensation through provincial programs and the ongoing support QCRS provides."
+      }
+    ]
+  }
+}

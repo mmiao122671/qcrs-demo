@@ -1,0 +1,63 @@
+{
+  "privacy": {
+    "hero": {
+      "eyebrow": "Legal",
+      "headline": "Privacy Policy",
+      "subheadline": "How Queens County Residential Services Inc. collects, uses and protects information shared with us.",
+      "image": "/images/about.jpg",
+      "alt": "QCRS community members together outdoors"
+    },
+    "updated": "Draft for QCRS staff review prior to launch",
+    "sections": [
+      {
+        "title": "Our commitment",
+        "body": "Queens County Residential Services Inc. (QCRS) respects the privacy of the individuals we support, their families, our staff, donors and website visitors. We are committed to collecting only the information we need, using it only for the purposes described, and safeguarding it with reasonable administrative and technical measures."
+      },
+      {
+        "title": "Information you share through the contact form",
+        "body": "When you submit our website contact form, we collect the name, email address, optional phone number, inquiry type and message you provide, along with basic technical metadata needed to prevent spam and deliver the message. This information is used to respond to your inquiry and is not sold or shared for marketing purposes.",
+        "confirm": "Contact form data handling, retention period, email delivery provider and storage location to be confirmed by QCRS staff."
+      },
+      {
+        "title": "Sensitive and medical information",
+        "body": "Please do not submit sensitive medical information, health records, or confidential details about another person through the website contact form. Our team will let you know how to share any required documents securely through approved channels."
+      },
+      {
+        "title": "Cookies and analytics",
+        "body": "This website does not use advertising cookies. Basic security measures may be used to protect the contact form from automated spam.",
+        "confirm": "Confirm whether QCRS uses any analytics or third-party cookies."
+      },
+      {
+        "title": "Third-party links",
+        "body": "Our website links to external services such as CanadaHelps, Google Maps and social media platforms. Those services have their own privacy practices, and we encourage you to review their policies before sharing information with them."
+      },
+      {
+        "title": "Questions or requests",
+        "body": "To ask about your personal information or how it is handled, contact our main office at 39 Maypoint Road, Charlottetown, PE C1E 0H5, call 902-566-4470, or email officeadmin@qcrs.ca."
+      }
+    ]
+  },
+  "accessibility": {
+    "hero": {
+      "eyebrow": "Accessibility",
+      "headline": "Accessibility for Everyone.",
+      "subheadline": "We are committed to making our website welcoming, understandable and usable by every member of our community.",
+      "image": "/images/mission.jpg",
+      "alt": "QCRS community members sharing a warm moment"
+    },
+    "commitment": "Queens County Residential Services Inc. is committed to meeting the Web Content Accessibility Guidelines (WCAG) 2.2 Level AA across this website. Accessibility is an ongoing practice, and we work to ensure that people of all abilities can find information about our programs, admissions, team and contact details independently.",
+    "measures": [
+      { "title": "Clear structure", "description": "Semantic headings, landmarks, skip-to-content navigation and descriptive link text." },
+      { "title": "Keyboard friendly", "description": "All interactive controls, menus, accordions and location selectors are operable by keyboard with visible focus indicators." },
+      { "title": "Readable design", "description": "High-contrast text, generous spacing, scalable type and 44px minimum touch targets on mobile." },
+      { "title": "Respect for motion", "description": "Animations and automatic slideshow transitions are reduced or paused when a visitor prefers reduced motion." },
+      { "title": "Images and alternatives", "description": "Meaningful alt text on photographs and accessible plain-text address and map alternatives." }
+    ],
+    "feedback": {
+      "title": "Tell us how we're doing",
+      "body": "If you encounter an accessibility barrier, or need information in another format, please let us know. We welcome your feedback and will work with you to provide the information you need.",
+      "contact": "Phone 902-566-4470 · Email officeadmin@qcrs.ca · 39 Maypoint Road, Charlottetown, PE C1E 0H5"
+    },
+    "standardNote": "A formal accessibility conformance statement and feedback response timeline should be confirmed by QCRS staff."
+  }
+}

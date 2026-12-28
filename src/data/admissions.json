@@ -1,0 +1,103 @@
+{
+  "hero": {
+    "eyebrow": "Admissions",
+    "headline": "How to Get Support.",
+    "subheadline": "We are all about creating unique opportunities for all. Here is a clear, step-by-step guide to starting a conversation about residential or community supports.",
+    "image": "/images/admissions.jpg",
+    "alt": "QCRS participants and team members sharing a moment together"
+  },
+  "whoWeSupport": {
+    "eyebrow": "Who We Support",
+    "headline": "Adults with intellectual disabilities in Prince Edward Island.",
+    "body": "QCRS provides residential programs and the Community Supports Program for adults ages 18 and over with intellectual disabilities. For adults accessing either our Residential Programs or the Community Supports Program, we complete a thorough assessment of each client and apply the right tools, guidance and support to help them meet their daily goals.",
+    "note": "Eligibility criteria, age requirements and referral pathways should be confirmed with QCRS admissions staff before publication."
+  },
+  "steps": {
+    "eyebrow": "The Process",
+    "headline": "A thoughtful, person-centred intake.",
+    "subheadline": "Every admission begins with a conversation and a planning session that includes the individual and their family, guardian and/or caregiver.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Reach out",
+        "description": "Call or email our Community Placement Coordinator or main office to tell us a little about the person and the kind of support you are looking for."
+      },
+      {
+        "number": "02",
+        "title": "Initial conversation",
+        "description": "We discuss goals, interests, daily routines, support needs and any questions your family may have, and explain which programs may be a good fit."
+      },
+      {
+        "number": "03",
+        "title": "Assessment & case planning",
+        "description": "Each client receives a case planning session with our team and their family, guardian and/or caregiver. Together we determine the level of support required and how best to assist."
+      },
+      {
+        "number": "04",
+        "title": "Support plan & placement",
+        "description": "The team develops behavioral strategies and the tools needed to teach new skills, enhance quality of life and ensure safety. We then work together on the right program or home placement."
+      },
+      {
+        "number": "05",
+        "title": "Ongoing review",
+        "description": "Plans are living documents. We check in regularly with the individual and family to adjust supports as goals and needs change."
+      }
+    ],
+    "processNote": "The exact referral, assessment and approval steps should be verified with QCRS admissions staff."
+  },
+  "documents": {
+    "eyebrow": "What to Prepare",
+    "headline": "Helpful information for your first conversation.",
+    "subheadline": "You do not need to have everything ready to reach out. These items can help us understand the person's needs more fully during the planning process.",
+    "items": [
+      "Basic contact information for the individual and family, guardian or caregiver",
+      "A short summary of the person's interests, strengths, routines and goals",
+      "Any existing support or person-centred planning documents, if available",
+      "Relevant information about daily living, communication or health support needs",
+      "Information about funding or provincial programs currently in place, if applicable"
+    ],
+    "note": "Please do not send sensitive medical information through the website contact form. Our team will guide you on how to share documents securely. Required documentation list to be confirmed by QCRS admissions staff."
+  },
+  "contactCard": {
+    "eyebrow": "Admissions Contact",
+    "headline": "Let's start with a conversation.",
+    "body": "Our Community Placement Coordinator is the best place to begin for residential placements, respite, associate family opportunities and community housing.",
+    "name": "Sarah Weeks",
+    "role": "Community Placement Coordinator",
+    "phone": "902-629-4425",
+    "phoneHref": "tel:+19026294425",
+    "email": "sweeks@qcrs.ca",
+    "emailHref": "mailto:sweeks@qcrs.ca",
+    "mainOffice": "Main Office · 902-566-4470 · officeadmin@qcrs.ca",
+    "note": "Admissions contact details to be confirmed."
+  },
+  "faq": {
+    "eyebrow": "Admissions FAQ",
+    "headline": "Common questions, answered clearly.",
+    "items": [
+      {
+        "question": "How long is the wait for a residential placement or respite?",
+        "answer": "Wait times vary depending on the type of support, availability of beds and individual needs. Respite beds are in high demand with limited availability. Contact our Community Placement Coordinator for current wait times.",
+        "confirm": "Wait times to be confirmed by QCRS staff."
+      },
+      {
+        "question": "Will we be able to visit a home before deciding?",
+        "answer": "We encourage families and individuals to meet the team and visit as part of the planning process. Respite can also be used as an acclimation process for a prospective resident. Please discuss visit arrangements with our Community Placement Coordinator.",
+        "confirm": "Home visit policy to be confirmed by QCRS staff."
+      },
+      {
+        "question": "What are the costs of QCRS programs?",
+        "answer": "Funding and cost-sharing depend on the program and provincial supports. Our team will walk you through any applicable fees and funding options during the intake conversation.",
+        "confirm": "Cost and funding details to be confirmed by QCRS staff."
+      },
+      {
+        "question": "Can a family member or guardian take part in planning?",
+        "answer": "Yes. Every client receives a case planning session with our team and the individual's family, guardian and/or caregiver, and family involvement is encouraged throughout."
+      },
+      {
+        "question": "Who do I contact if I am not sure which program fits?",
+        "answer": "Start with our main office at 902-566-4470 or Community Placement Coordinator Sarah Weeks at 902-629-4425. We will help you explore the options without pressure."
+      }
+    ]
+  }
+}

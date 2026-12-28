@@ -1,0 +1,160 @@
+{
+  "hero": {
+    "eyebrow": "Our Team",
+    "headline": "The People Behind the Support.",
+    "subheadline": "At QCRS, a dedicated team of employees, program managers, coordinators and volunteers provide individualized service to over 130 clients across Prince Edward Island.",
+    "image": "/images/mission.jpg",
+    "alt": "QCRS participants together in a community setting"
+  },
+  "intro": "Our team networks with a wide range of partners, private operators and consultants who are key to the quality and continuity of our programs and services — including program funders and supporters, associate families (hosts), respite care providers and consultants. Portraits of staff and board members can be added as approved photographs become available.",
+  "portraitPlaceholder": "/images/gallery-11.jpg",
+  "board": {
+    "eyebrow": "Governance",
+    "headline": "Board of Directors",
+    "intro": "QCRS Inc. operates under the guidance of a dedicated Board of Directors. We sincerely appreciate the contributions that each of these talented and generous individuals make towards the achievement of our goals.",
+    "executive": [
+      { "name": "Geoff Connolly", "role": "President" },
+      { "name": "John MacDonald", "role": "Vice President" },
+      { "name": "Ling Chen", "role": "Treasurer" },
+      { "name": "Sean Corcoran", "role": "Secretary" }
+    ],
+    "directors": [
+      { "name": "Allen Perry", "role": "Director" },
+      { "name": "Susan Maynard", "role": "Director" },
+      { "name": "Colin MacPhail", "role": "Director" },
+      { "name": "George Deviat", "role": "Director" },
+      { "name": "Jamie MacPhail", "role": "Director" },
+      { "name": "Cathy McPhail", "role": "Director" }
+    ]
+  },
+  "leadership": {
+    "eyebrow": "Administration",
+    "headline": "Leadership & Office Team",
+    "members": [
+      {
+        "name": "Bill Lawlor",
+        "role": "Executive Director",
+        "phone": "902-629-4426",
+        "phoneHref": "tel:+19026294426",
+        "email": "blawlor@qcrs.ca",
+        "emailHref": "mailto:blawlor@qcrs.ca"
+      },
+      {
+        "name": "Ron Kelly",
+        "role": "Financial Officer",
+        "phone": "902-629-4634",
+        "phoneHref": "tel:+19026294634",
+        "email": "rkelly@qcrs.ca",
+        "emailHref": "mailto:rkelly@qcrs.ca"
+      },
+      {
+        "name": "Lisa Murray",
+        "role": "Financial Assistant",
+        "phone": "902-629-4636",
+        "phoneHref": "tel:+19026294636",
+        "email": "lmurray@qcrs.ca",
+        "emailHref": "mailto:lmurray@qcrs.ca"
+      },
+      {
+        "name": "Jolene Cole",
+        "role": "HR and Organizational Support",
+        "phone": "902-629-4637",
+        "phoneHref": "tel:+19026294637",
+        "email": "jcole@qcrs.ca",
+        "emailHref": "mailto:jcole@qcrs.ca"
+      },
+      {
+        "name": "Sherri Spatuk",
+        "role": "Office Manager",
+        "phone": "902-566-4470",
+        "phoneHref": "tel:+19025664470",
+        "email": "officeadmin@qcrs.ca",
+        "emailHref": "mailto:officeadmin@qcrs.ca"
+      },
+      {
+        "name": "Carrie Ward",
+        "role": "Assistant",
+        "phone": "902-566-4470",
+        "phoneHref": "tel:+19025664470",
+        "email": "officeadmin@qcrs.ca",
+        "emailHref": "mailto:officeadmin@qcrs.ca",
+        "viaMainOffice": true
+      }
+    ]
+  },
+  "programManagement": {
+    "eyebrow": "Program Leadership",
+    "headline": "Program Management & Coordination",
+    "members": [
+      {
+        "name": "Sarah Weeks",
+        "role": "Program Manager (36 Parkman) & Community Placement Coordinator",
+        "phone": "902-629-4425",
+        "phoneHref": "tel:+19026294425",
+        "email": "sweeks@qcrs.ca",
+        "emailHref": "mailto:sweeks@qcrs.ca"
+      },
+      {
+        "name": "Barb Mullally",
+        "role": "Program Manager (Pioneer, Beach View & Life Bridge Homes)",
+        "phone": "902-629-4427",
+        "phoneHref": "tel:+19026294427",
+        "email": "bmullally@qcrs.ca",
+        "emailHref": "mailto:bmullally@qcrs.ca"
+      },
+      {
+        "name": "Steven Campbell",
+        "role": "Program Manager (Community Supports Program)",
+        "phone": "902-629-8444",
+        "phoneHref": "tel:+19026298444",
+        "email": "scampbell@qcrs.ca",
+        "emailHref": "mailto:scampbell@qcrs.ca"
+      },
+      {
+        "name": "Lori Barry",
+        "role": "Program Coordinator (Community Supports Program)",
+        "phone": "902-566-5279",
+        "phoneHref": "tel:+19025665279",
+        "email": "lbarry@qcrs.ca",
+        "emailHref": "mailto:lbarry@qcrs.ca"
+      },
+      {
+        "name": "Leslie MacDougall",
+        "role": "Program Manager (Mitchell, Maypoint, Stratford & Woodward Homes)",
+        "phone": "902-629-7057",
+        "phoneHref": "tel:+19026297057",
+        "email": "lmacdougall@qcrs.ca",
+        "emailHref": "mailto:lmacdougall@qcrs.ca"
+      },
+      {
+        "name": "Nick Young",
+        "role": "Program Manager (St. Peter's, MacQuarrie & 34 Parkman Homes)",
+        "phone": "902-629-4428",
+        "phoneHref": "tel:+19026294428",
+        "email": "nyoung@qcrs.ca",
+        "emailHref": "mailto:nyoung@qcrs.ca"
+      },
+      {
+        "name": "Jodi Saindon",
+        "role": "Program Manager (Hemlock, Inkerman & Pioneer Apartment)",
+        "phone": "902-629-4638",
+        "phoneHref": "tel:+19026294638",
+        "email": "jsaindon@qcrs.ca",
+        "emailHref": "mailto:jsaindon@qcrs.ca"
+      }
+    ]
+  },
+  "supportStaff": {
+    "eyebrow": "Direct Support",
+    "headline": "Our Support Staff",
+    "intro": "The heart of QCRS is the people who show up every day — building trust, sharing ordinary moments and helping each individual live a life of their own choosing.",
+    "roles": [
+      { "title": "Residential Support Workers", "description": "Provide 24-hour support in our group homes, small options homes and Life Bridge, assisting with daily living, skills and community participation." },
+      { "title": "Community Support Workers", "description": "Support individuals through the Community Supports Program in day activities, employment preparation, lifelong learning and community access." },
+      { "title": "Day Program Workers", "description": "Create engaging, person-centred experiences in arts, recreation, cooking, music, sports and community outings." },
+      { "title": "Casual Relief Staff", "description": "Step in flexibly to maintain consistent, familiar support when regular team members are away." },
+      { "title": "Administrative Staff", "description": "Keep operations, communications, finance and coordination running smoothly behind the scenes." }
+    ],
+    "cta": { "label": "Explore Careers at QCRS", "to": "/careers" }
+  }
+}

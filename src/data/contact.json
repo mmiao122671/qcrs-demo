@@ -1,0 +1,45 @@
+{
+  "hero": {
+    "eyebrow": "Contact Us",
+    "headline": "Let's Connect. We're Here to Help.",
+    "subheadline": "Whether you have a question about programs, admissions, careers or supporting QCRS, our team would be glad to hear from you.",
+    "image": "/images/contact.jpg",
+    "alt": "QCRS main office entrance at 39 Maypoint Road in Charlottetown"
+  },
+  "details": {
+    "eyebrow": "Get in Touch",
+    "headline": "Reach our main office.",
+    "officeLabel": "Main Office",
+    "hoursLabel": "Office Hours",
+    "hours": "Monday – Friday, 8:00 AM – 4:00 PM",
+    "hoursNote": "Office hours to be confirmed.",
+    "addressLabel": "Address",
+    "phoneLabel": "Phone",
+    "faxLabel": "Fax",
+    "emailLabel": "Email",
+    "inquiryTypes": [
+      "General inquiry",
+      "Programs & services",
+      "Admissions & referrals",
+      "Careers & employment",
+      "Donations & giving",
+      "Partnerships & community"
+    ]
+  },
+  "form": {
+    "eyebrow": "Send a Message",
+    "headline": "We'll get back to you.",
+    "subheadline": "Please fill out the form below and a member of our team will respond during office hours.",
+    "privacyNotice": "Your information is used only to respond to your inquiry and is handled in accordance with our Privacy Policy. Please do not include sensitive medical information, personal health details or confidential third-party information in this form.",
+    "successTitle": "Thank you — your message has been sent.",
+    "successBody": "A member of the QCRS team will reply as soon as possible during office hours. If your matter is urgent, please call 902-566-4470.",
+    "errorTitle": "We could not send your message right now.",
+    "errorBody": "Please try again in a moment, or contact our main office at 902-566-4470 or officeadmin@qcrs.ca."
+  },
+  "map": {
+    "eyebrow": "Find Us",
+    "headline": "39 Maypoint Road, Charlottetown.",
+    "embedUrl": "https://www.google.com/maps?q=39+Maypoint+Road%2C+Charlottetown%2C+PE+C1E+0H5&output=embed",
+    "plainAddress": "Queens County Residential Services Inc., 39 Maypoint Road, Charlottetown, Prince Edward Island C1E 0H5, Canada"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "hero": {
+    "eyebrow": "Support Our Work",
+    "headline": "Together, We Make a Difference.",
+    "subheadline": "Your generosity helps create homes, build skills and open doors to community life for adults with intellectual disabilities across Prince Edward Island.",
+    "image": "/images/donate.jpg",
+    "alt": "QCRS community members sharing a moment of joy",
+    "cta": { "label": "Donate Now", "url": "https://www.canadahelps.org/en/charities/queens-county-residential-services-inc/" }
+  },
+  "impact": {
+    "eyebrow": "Why Your Support Matters",
+    "headline": "Every gift helps build a life of possibility.",
+    "subheadline": "Donations support the people, places and advocacy that make inclusion real.",
+    "cards": [
+      {
+        "title": "Capital for Housing",
+        "description": "Help meet the growing demand for residential support and safe, welcoming housing in our community and across the province.",
+        "icon": "home",
+        "image": "/images/residential.jpg",
+        "alt": "QCRS residents and staff outdoors together"
+      },
+      {
+        "title": "Assistive Devices",
+        "description": "Help fund daily living aids, assistive technologies and devices that support independence and participation for the individuals we serve.",
+        "icon": "sparkles",
+        "image": "/images/gallery-4.jpg",
+        "alt": "A participant expressing creativity through painting"
+      },
+      {
+        "title": "Advocacy",
+        "description": "Support public policies that improve programs and services for adults with intellectual disabilities and their families.",
+        "icon": "megaphone",
+        "image": "/images/gallery-16.jpg",
+        "alt": "A group of people playing together outdoors in the community"
+      }
+    ]
+  },
+  "giving": {
+    "eyebrow": "Ways to Give",
+    "headline": "Choose the way that works for you.",
+    "canadaHelpsTitle": "Donate securely through CanadaHelps",
+    "canadaHelpsBody": "One-time and monthly gifts can be made through our CanadaHelps charity page. Monthly giving helps us maximize donor dollars and plan ahead for the people who count on us.",
+    "canadaHelpsUrl": "https://www.canadahelps.org/en/charities/queens-county-residential-services-inc/",
+    "canadaHelpsLabel": "Donate via CanadaHelps",
+    "registrationLabel": "Charitable Registration Number",
+    "registrationNumber": "To be confirmed",
+    "ways": [
+      {
+        "title": "Monthly Giving",
+        "description": "Provide steady, predictable support that helps us plan and sustain essential services year-round."
+      },
+      {
+        "title": "One-Time & In Memoriam",
+        "description": "Join our journey to improve quality of life, or honour a family member, friend or colleague with a gift in their memory."
+      },
+      {
+        "title": "Fundraising & Planned Giving",
+        "description": "Organize a community fundraiser, explore planned giving for future housing, or share our work with your network."
+      }
+    ]
+  },
+  "closing": {
+    "eyebrow": "Thank You",
+    "headline": "Because of you, more people have a place to belong.",
+    "body": "Whether you give time, talent, voice or a financial gift, you are part of the QCRS community. Thank you for helping us build a place where everyone is valued.",
+    "primary": { "label": "Donate via CanadaHelps", "url": "https://www.canadahelps.org/en/charities/queens-county-residential-services-inc/" },
+    "secondary": { "label": "Contact Us", "to": "/contact" }
+  }
+}

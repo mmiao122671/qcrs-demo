@@ -1,0 +1,78 @@
+{
+  "name": "Queens County Residential Services Inc.",
+  "shortName": "QCRS",
+  "tagline": "Under One Roof – A Community Where Everyone Belongs.",
+  "description": "QCRS Inc. is a not-for-profit organization in Prince Edward Island that delivers a range of programs and services to adults with intellectual disabilities.",
+  "url": "https://www.qcrs.ca",
+  "locale": "en_CA",
+  "logo": "/images/logo-horizontal.png",
+  "logoMark": "/images/logo-mark.png",
+  "favicon": "/images/favicon.png",
+  "contact": {
+    "addressLine1": "39 Maypoint Road",
+    "addressLine2": "Charlottetown, PE C1E 0H5",
+    "fullAddress": "39 Maypoint Road, Charlottetown, PE C1E 0H5",
+    "phone": "902-566-4470",
+    "phoneHref": "tel:+19025664470",
+    "fax": "902-566-9998",
+    "email": "officeadmin@qcrs.ca",
+    "emailHref": "mailto:officeadmin@qcrs.ca",
+    "hours": "Monday – Friday, 8:00 AM – 4:00 PM",
+    "hoursConfirmed": false,
+    "mapQuery": "39+Maypoint+Road,+Charlottetown,+PE+C1E+0H5",
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=39+Maypoint+Road%2C+Charlottetown%2C+PE+C1E+0H5"
+  },
+  "navigation": [
+    { "label": "Home", "to": "/" },
+    { "label": "About Us", "to": "/about" },
+    { "label": "Programs", "to": "/programs" },
+    { "label": "Admissions", "to": "/admissions" },
+    { "label": "Our Team", "to": "/team" },
+    { "label": "Careers", "to": "/careers" },
+    { "label": "Contact Us", "to": "/contact" }
+  ],
+  "donate": {
+    "label": "Donate",
+    "to": "/donate",
+    "canadaHelpsUrl": "https://www.canadahelps.org/en/charities/queens-county-residential-services-inc/"
+  },
+  "footerLinks": [
+    { "label": "Privacy Policy", "to": "/privacy" },
+    { "label": "Accessibility", "to": "/accessibility" }
+  ],
+  "social": [
+    { "label": "Facebook", "url": "https://www.facebook.com/qcresidentialservices/", "icon": "facebook" }
+  ],
+  "seo": {
+    "defaultTitle": "Queens County Residential Services Inc. | QCRS",
+    "titleTemplate": "%s | QCRS",
+    "defaultDescription": "QCRS Inc. is a not-for-profit organization in Prince Edward Island that delivers a range of programs and services to adults with intellectual disabilities.",
+    "defaultImage": "/images/hero-slide-3.jpg",
+    "orgSchema": {
+      "@context": "https://schema.org",
+      "@type": ["NGO", "LocalBusiness"],
+      "name": "Queens County Residential Services Inc.",
+      "alternateName": "QCRS",
+      "url": "https://www.qcrs.ca",
+      "logo": "https://www.qcrs.ca/images/logo-horizontal.png",
+      "image": "https://www.qcrs.ca/images/hero-slide-3.jpg",
+      "description": "QCRS Inc. is a not-for-profit organization delivering residential and community support programs to adults with intellectual disabilities in Prince Edward Island.",
+      "email": "officeadmin@qcrs.ca",
+      "telephone": "+1-902-566-4470",
+      "faxNumber": "+1-902-566-9998",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "39 Maypoint Road",
+        "addressLocality": "Charlottetown",
+        "addressRegion": "PE",
+        "postalCode": "C1E 0H5",
+        "addressCountry": "CA"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Prince Edward Island"
+      },
+      "sameAs": ["https://www.facebook.com/qcresidentialservices/"]
+    }
+  }
+}
