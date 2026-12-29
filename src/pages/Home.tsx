@@ -202,14 +202,11 @@ export default function Home() {
                 <p className="mt-3 max-w-[15rem] text-sm font-extrabold leading-snug text-[#15233A]">
                   {stat.label}
                 </p>
-                <p className="mt-2 text-[10px] leading-snug text-[#15233A]/60">{stat.source}</p>
               </div>
             ))}
           </div>
 
-          <p className="mt-10 max-w-2xl text-[11px] leading-relaxed text-[#15233A]/70">
-            {data.supportInAction.note}
-          </p>
+      
         </div>
       </section>
     </>
