@@ -4,7 +4,7 @@ import { ArrowRight, Pause, Play } from 'lucide-react';
 import { t } from '../data/strings';
 
 type HeroAction = { label: string; to?: string; url?: string };
-type Slide = { image: string; alt: string; position?: string };
+type Slide = { image: string; alt: string; position?: string; fit?: string };
 
 type HeroProps = {
   eyebrow: string;
@@ -18,10 +18,6 @@ type HeroProps = {
   secondaryCta?: HeroAction;
   compact?: boolean;
 };
-
-function prefersReducedMotion() {
-  return typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-}
 
 function ActionButton({ action, primary }: { action: HeroAction; primary: boolean }) {
   const cls = primary ? 'btn-primary' : 'btn-secondary';
@@ -55,13 +51,13 @@ export default function Hero({
 }: HeroProps) {
   const activeSlides = slides && slides.length > 0 ? slides : image ? [{ image, alt, position }] : [];
   const [index, setIndex] = useState(0);
-  const [playing, setPlaying] = useState(!prefersReducedMotion());
+  const [playing, setPlaying] = useState(true);
 
   useEffect(() => {
-    if (!slides || slides.length < 2 || !playing || prefersReducedMotion()) return;
+    if (!slides || slides.length < 2 || !playing) return;
     const timer = window.setInterval(() => {
       setIndex((i) => (i + 1) % slides.length);
-    }, 6500);
+    }, 2000);
     return () => window.clearInterval(timer);
   }, [slides, playing]);
 
@@ -69,23 +65,41 @@ export default function Hero({
     <section
       aria-label={headline}
       className={`relative isolate flex items-center overflow-hidden bg-brand-primary ${
-        compact ? 'min-h-[420px] sm:min-h-[480px]' : 'min-h-[540px] sm:min-h-[600px] lg:min-h-[660px]'
+        compact ? 'min-h-[420px] sm:min-h-[480px]' : 'min-h-[620px] sm:min-h-[720px] lg:min-h-[820px]'
       }`}
     >
-      <div className="absolute inset-0 -z-20">
-        {activeSlides.map((slide, i) => (
-          <img
-            key={slide.image}
-            src={slide.image}
-            alt={i === index ? slide.alt : ''}
-            aria-hidden={i !== index}
-            loading={i === 0 ? 'eager' : 'lazy'}
-            className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-1000 ease-in-out ${
-              i === index ? 'opacity-100' : 'opacity-0'
-            }`}
-            style={{ objectPosition: slide.position || 'center' }}
-          />
-        ))}
+      <div className="absolute inset-0 -z-20 bg-brand-primary">
+        {activeSlides.map((slide, i) => {
+          const isActive = i === index;
+          const fitContain = slide.fit === 'contain';
+          return (
+            <div
+              key={slide.image}
+              className={`absolute inset-0 transition-opacity duration-500 ease-in-out ${
+                isActive ? 'opacity-100' : 'opacity-0'
+              }`}
+            >
+              {fitContain && (
+                <img
+                  src={slide.image}
+                  alt=""
+                  aria-hidden="true"
+                  loading={i === 0 ? 'eager' : 'lazy'}
+                  className="absolute inset-0 hidden h-full w-full scale-110 object-cover opacity-60 blur-2xl lg:block"
+                  style={{ objectPosition: slide.position || 'center' }}
+                />
+              )}
+              <img
+                src={slide.image}
+                alt={isActive ? slide.alt : ''}
+                aria-hidden={!isActive}
+                loading={i === 0 ? 'eager' : 'lazy'}
+                className={`absolute inset-0 h-full w-full object-cover ${fitContain ? 'lg:object-contain' : ''}`}
+                style={{ objectPosition: slide.position || 'center' }}
+              />
+            </div>
+          );
+        })}
       </div>
       <div className="hero-overlay absolute inset-0 -z-10" aria-hidden="true" />
 
@@ -131,6 +145,7 @@ export default function Hero({
             type="button"
             onClick={() => setPlaying((p) => !p)}
             aria-label={playing ? t('pauseSlideshow') : t('playSlideshow')}
+            title={playing ? t('pauseSlideshow') : t('playSlideshow')}
             className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-white/15 text-white backdrop-blur-sm transition hover:bg-white/30"
           >
             {playing ? <Pause className="h-4 w-4" aria-hidden="true" /> : <Play className="h-4 w-4" aria-hidden="true" />}

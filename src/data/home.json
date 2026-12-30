@@ -20,6 +20,16 @@
         "image": "/images/hero-slide-2.jpg",
         "alt": "A music therapist playing guitar with an adult participant during a QCRS activity",
         "position": "center 30%"
+      },
+      {
+        "image": "/images/hero-slide-4.jpeg",
+        "alt": "Four QCRS participants and staff posing by the waterfront with a cruise ship",
+        "position": "center"
+      },
+      {
+        "image": "/images/hero-slide-5.jpeg",
+        "alt": "QCRS participants and staff enjoying a sunny outing together at a water park",
+        "position": "center"
       }
     ]
   },
