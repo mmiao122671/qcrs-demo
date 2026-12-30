@@ -102,11 +102,13 @@
     "body": "Behind every support plan is a person with dreams, routines, favourite songs, family ties and a place in this community. This space is reserved for stories and portraits shared with explicit, ongoing consent from the individuals and their families.",
     "consentNote": "We are currently preparing consent-approved participant stories and portraits for this section. Until then, we invite you to meet the people who make QCRS possible and explore the programs that support them.",
     "galleryIntro": "A glimpse of community life at QCRS",
+    "video": {
+      "src": "/videos/life-in-csp.mp4",
+      "poster": "/images/gallery-7.jpg",
+      "alt": "Life in the Community Supports Program at QCRS"
+    },
     "gallery": [
-      { "image": "/images/gallery-7.jpg", "alt": "Three people smiling together while apple picking in an orchard" },
-      { "image": "/images/gallery-9.jpg", "alt": "A support worker and an adult participant laughing on a boat dock" },
-      { "image": "/images/gallery-16.jpg", "alt": "A group playing a game together on a grassy field" },
-      { "image": "/images/gallery-4.jpg", "alt": "A participant painting colourful artwork at a table" }
+      { "image": "/images/gallery-7.jpg", "alt": "Three people smiling together while apple picking in an orchard" }
     ],
     "cta": { "label": "Meet Our Team", "to": "/team" }
   },

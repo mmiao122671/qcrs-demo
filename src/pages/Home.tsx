@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Clock, FileText, Handshake, ShieldCheck, UsersRound } from 'lucide-react';
 import Hero from '../components/Hero';
@@ -7,6 +8,17 @@ import data from '../data/home.json';
 import { t } from '../data/strings';
 
 export default function Home() {
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+    video.muted = true;
+    void video.play().catch(() => {
+      // Autoplay may be blocked by browser settings; controls remain available.
+    });
+  }, []);
+
   return (
     <>
       <SEO title="A Place to Belong. A Community to Grow." />
@@ -125,7 +137,7 @@ export default function Home() {
       {/* People at the Centre */}
       <section id="people-at-the-centre" className="scroll-mt-24 bg-white section-pad">
         <div className="container-page">
-          <div className="grid items-center gap-10 lg:grid-cols-12">
+          <div className="grid items-start gap-10 lg:grid-cols-12">
             <div className="lg:col-span-5">
               <SectionHeading eyebrow={data.stories.eyebrow} headline={data.stories.headline} />
               <p className="mt-5 text-base leading-relaxed text-brand-ink/80">{data.stories.body}</p>
@@ -143,15 +155,20 @@ export default function Home() {
               <p className="mb-4 text-xs font-extrabold uppercase tracking-widest text-brand-secondary">
                 {data.stories.galleryIntro}
               </p>
-              <div className="grid grid-cols-2 gap-4">
-                {data.stories.gallery.map((photo, i) => (
-                  <figure
-                    key={photo.image}
-                    className={`overflow-hidden rounded-3xl bg-brand-light-blue shadow-card ${i === 0 ? 'col-span-2 aspect-[16/7]' : 'aspect-[4/3]'}`}
-                  >
-                    <img src={photo.image} alt={photo.alt} loading="lazy" className="h-full w-full object-cover" />
-                  </figure>
-                ))}
+              <div className="overflow-hidden rounded-3xl bg-brand-light-blue shadow-card">
+                <video
+                  ref={videoRef}
+                  src={data.stories.video.src}
+                  poster={data.stories.video.poster}
+                  aria-label={data.stories.video.alt}
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  controls
+                  preload="metadata"
+                  className="aspect-[4/3] w-full bg-brand-ink object-cover"
+                />
               </div>
             </div>
           </div>
