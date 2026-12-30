@@ -6,15 +6,6 @@
     "image": "/images/day-program.jpg",
     "alt": "Adults participating in a QCRS day program activity"
   },
-  "residentialIntro": {
-    "id": "residential-programs",
-    "eyebrow": "Residential Programs",
-    "headline": "Stability, social and community involvement, and a home to call their own.",
-    "body": "QCRS Residential Programs offer a home and services designed to enrich the lives of adults, ages 18 and over, with intellectual disabilities. We offer group homes, small options homes and Life Bridge housing — each shaped by person-centred planning, individual preferences and family involvement.",
-    "contact": "Community Placement Coordinator Sarah Weeks · 902-629-4425 · sweeks@qcrs.ca",
-    "image": "/images/residential.jpg",
-    "alt": "QCRS residents and staff smiling together during an outdoor outing"
-  },
   "programs": [
     {
       "id": "community-supports-program",
