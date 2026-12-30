@@ -35,7 +35,7 @@
   },
   "welcome": {
     "eyebrow": "Welcome to QCRS",
-    "headline": "Support that honours the person, every step of the way.",
+    "headline": "A place for everyone to grow.",
     "body": "For nearly 50 years, Queens County Residential Services Inc. has partnered with adults with intellectual disabilities, their families and the community of Prince Edward Island. We provide person-centred residential and community supports that promote choice, independence, dignity and a genuine sense of belonging.",
     "pillars": [
       {
@@ -61,10 +61,10 @@
     ]
   },
   "featuredPrograms": {
-    "eyebrow": "Discover Our Programs",
-    "headline": "Two pathways, one shared promise: a meaningful life.",
+    "eyebrow": "Find your next step",
+    "headline": "Discover Our Programs",
     "subheadline": "Whether someone is looking for a home to call their own or support to thrive in the community, we listen first and build a plan together.",
-    "viewAllLabel": "View all 7 programs",
+    "viewAllLabel": "View all programs",
     "items": [
       {
         "title": "Community Supports Program",
@@ -85,15 +85,15 @@
     ]
   },
   "values": {
-    "eyebrow": "Our Values",
-    "headline": "What guides us, in every decision.",
+    "eyebrow": "What guides us",
+    "headline": "Our values show up in the everyday.",
     "subheadline": "These five commitments shape how we work with individuals, families and one another.",
     "items": [
-      { "title": "Choice", "description": "Every person has a voice in the decisions and choices affecting their life." },
-      { "title": "Dignity", "description": "We treat every individual with respect, warmth and unconditional positive regard." },
-      { "title": "Independence", "description": "We support people to build skills and confidence to live as fully as they wish." },
-      { "title": "Personal Growth", "description": "Everyone has the opportunity to grow and be supported in reaching their capacity." },
-      { "title": "Community Inclusion", "description": "We nurture family relationships, friendships and belonging in the wider community." }
+      { "title": "Choice", "description": "People lead decisions about their own lives." },
+      { "title": "Dignity", "description": "Every person is met with respect and care." },
+      { "title": "Independence", "description": "Support builds confidence and possibility." },
+      { "title": "Personal Growth", "description": "Learning and new experiences are for everyone." },
+      { "title": "Community Inclusion", "description": "Belonging happens when everyone can take part." }
     ]
   },
   "stories": {
