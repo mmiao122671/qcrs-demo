@@ -16,21 +16,21 @@
         "title": "Capital for Housing",
         "description": "Help meet the growing demand for residential support and safe, welcoming housing in our community and across the province.",
         "icon": "home",
-        "image": "/images/residential.jpg",
+        "image": "/images/capitalforhousing.jpg",
         "alt": "QCRS residents and staff outdoors together"
       },
       {
         "title": "Assistive Devices",
         "description": "Help fund daily living aids, assistive technologies and devices that support independence and participation for the individuals we serve.",
         "icon": "sparkles",
-        "image": "/images/gallery-4.jpg",
+        "image": "/images/assistivedevices.jpg",
         "alt": "A participant expressing creativity through painting"
       },
       {
         "title": "Advocacy",
         "description": "Support public policies that improve programs and services for adults with intellectual disabilities and their families.",
         "icon": "megaphone",
-        "image": "/images/gallery-16.jpg",
+        "image": "/images/advocacy.jpg",
         "alt": "A group of people playing together outdoors in the community"
       }
     ]
@@ -39,6 +39,7 @@
     "eyebrow": "Ways to Give",
     "headline": "Choose the way that works for you.",
     "canadaHelpsTitle": "Donate securely through CanadaHelps",
+    "canadaHelpsImage": "/images/donatesecurely.jpg",
     "canadaHelpsBody": "One-time and monthly gifts can be made through our CanadaHelps charity page. Monthly giving helps us maximize donor dollars and plan ahead for the people who count on us.",
     "canadaHelpsUrl": "https://www.canadahelps.org/en/charities/queens-county-residential-services-inc/",
     "canadaHelpsLabel": "Donate via CanadaHelps",

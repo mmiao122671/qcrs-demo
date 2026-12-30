@@ -46,18 +46,28 @@ export default function Donate() {
       <section className="bg-brand-light-blue/70 section-pad">
         <div className="container-page grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-7">
-            <div className="rounded-4xl bg-brand-primary p-8 text-white shadow-lift sm:p-10">
-              <span className="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-brand-yellow text-brand-primary">
-                <Heart className="h-7 w-7 fill-current" aria-hidden="true" />
-              </span>
-              <h2 className="mt-5 text-2xl font-extrabold sm:text-3xl">{data.giving.canadaHelpsTitle}</h2>
-              <p className="mt-4 text-sm leading-relaxed text-white/85 sm:text-base">{data.giving.canadaHelpsBody}</p>
-              <a href={data.giving.canadaHelpsUrl} target="_blank" rel="noopener noreferrer" className="btn-primary mt-7">
-                {data.giving.canadaHelpsLabel} <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-              </a>
-              <p className="mt-5 text-xs text-white/75">
-                {data.giving.registrationLabel}: {data.giving.registrationNumber}
-              </p>
+            <div className="relative isolate overflow-hidden rounded-4xl bg-brand-primary p-8 text-white shadow-lift ring-1 ring-white/10 sm:p-10">
+              <img
+                src={data.giving.canadaHelpsImage}
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+                className="absolute inset-0 -z-20 h-full w-full object-cover object-[70%_center] opacity-50"
+              />
+              <div className="hero-overlay absolute inset-0 -z-10" aria-hidden="true" />
+              <div className="relative max-w-lg">
+                <span className="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-brand-yellow text-brand-primary shadow-soft">
+                  <Heart className="h-7 w-7 fill-current" aria-hidden="true" />
+                </span>
+                <h2 className="mt-5 text-2xl font-extrabold sm:text-3xl">{data.giving.canadaHelpsTitle}</h2>
+                <p className="mt-4 text-sm leading-relaxed text-white/90 sm:text-base">{data.giving.canadaHelpsBody}</p>
+                <a href={data.giving.canadaHelpsUrl} target="_blank" rel="noopener noreferrer" className="btn-primary mt-7">
+                  {data.giving.canadaHelpsLabel} <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                </a>
+                <p className="mt-5 text-xs text-white/75">
+                  {data.giving.registrationLabel}: {data.giving.registrationNumber}
+                </p>
+              </div>
             </div>
           </div>
           <div className="lg:col-span-5">
