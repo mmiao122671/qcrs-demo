@@ -34,10 +34,15 @@ export default {
           '0%': { opacity: '0' },
           '100%': { opacity: '1' },
         },
+        fadeInFast: {
+          '0%': { opacity: '0', transform: 'translateY(6px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
       },
       animation: {
         fadeUp: 'fadeUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) both',
         fadeIn: 'fadeIn 0.6s ease-out both',
+        fadeInFast: 'fadeInFast 0.3s ease-out both',
       },
     },
   },
