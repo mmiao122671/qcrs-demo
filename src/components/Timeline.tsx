@@ -51,10 +51,10 @@ export default function Timeline({ items }: { items: TimelineItem[] }) {
               type="button"
               onClick={() => setActive(i)}
               aria-pressed={isActive}
-              className={`flex items-center gap-2.5 rounded-2xl border px-3 py-3 text-left transition duration-200 ${
+              className={`flex items-center gap-2.5 rounded-2xl border px-3 py-3 text-left transition-all duration-200 ease-out ${
                 isActive
-                  ? 'border-brand-primary bg-white shadow-card ring-2 ring-brand-primary/10'
-                  : 'border-brand-primary/15 bg-white/60 hover:border-brand-primary/40 hover:bg-white'
+                  ? '-translate-y-0.5 border-brand-primary bg-white shadow-lift ring-2 ring-brand-primary/10'
+                  : 'border-brand-primary/15 bg-white/60 hover:-translate-y-1 hover:border-brand-primary/40 hover:bg-white hover:shadow-lift focus-visible:-translate-y-1 focus-visible:shadow-lift active:-translate-y-0.5'
               }`}
             >
               <span

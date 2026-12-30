@@ -36,7 +36,14 @@ export default function ProgramCard({
       className={`scroll-mt-24 ${shaded ? 'bg-brand-light-blue/70' : 'bg-white'}`}
     >
       <div className="container-page section-pad !py-14 sm:!py-18 lg:!py-20">
-        <div className={`grid items-center gap-10 lg:grid-cols-12 lg:gap-14 ${reverse ? 'lg:[&>*:first-child]:order-2' : ''}`}>
+        <div
+          className={`card-base p-6 transition-all duration-300 ease-out sm:p-8 lg:p-10 ${
+            open
+              ? '-translate-y-1 shadow-lift'
+              : 'hover:-translate-y-1 hover:shadow-lift focus-within:-translate-y-1 focus-within:shadow-lift active:-translate-y-0.5'
+          }`}
+        >
+          <div className={`grid items-center gap-10 lg:grid-cols-12 lg:gap-14 ${reverse ? 'lg:[&>*:first-child]:order-2' : ''}`}>
           <div className="lg:col-span-6">
             <div className="relative overflow-hidden rounded-4xl bg-brand-light-blue shadow-soft">
               <img
@@ -108,6 +115,7 @@ export default function ProgramCard({
                 </p>
               </div>
             )}
+          </div>
           </div>
         </div>
       </div>
