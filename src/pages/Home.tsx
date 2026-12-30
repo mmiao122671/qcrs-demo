@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Clock, FileText, Handshake, ShieldCheck, UsersRound } from 'lucide-react';
 import Hero from '../components/Hero';
@@ -7,8 +7,34 @@ import { ActionLink, DecorativeSun, IconBubble, SectionHeading } from '../compon
 import data from '../data/home.json';
 import { t } from '../data/strings';
 
+function CountUp({ value, active }: { value: string; active: boolean }) {
+  const match = value.match(/^([\d,]+)(.*)$/);
+  const target = match ? Number(match[1].replace(/,/g, '')) : 0;
+  const suffix = match ? match[2] : value;
+  const [current, setCurrent] = useState(0);
+
+  useEffect(() => {
+    if (!active || !Number.isFinite(target)) return;
+    const duration = 1600;
+    const start = performance.now();
+    let frame = 0;
+    const tick = (now: number) => {
+      const progress = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      setCurrent(Math.round(target * eased));
+      if (progress < 1) frame = requestAnimationFrame(tick);
+    };
+    frame = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(frame);
+  }, [active, target]);
+
+  return <>{current.toLocaleString('en-CA')}{suffix}</>;
+}
+
 export default function Home() {
   const videoRef = useRef<HTMLVideoElement>(null);
+  const statsRef = useRef<HTMLDivElement>(null);
+  const [statsVisible, setStatsVisible] = useState(false);
 
   useEffect(() => {
     const video = videoRef.current;
@@ -17,6 +43,22 @@ export default function Home() {
     void video.play().catch(() => {
       // Autoplay may be blocked by browser settings; controls remain available.
     });
+  }, []);
+
+  useEffect(() => {
+    const el = statsRef.current;
+    if (!el) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setStatsVisible(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.25 }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
   }, []);
 
   return (
@@ -193,28 +235,28 @@ export default function Home() {
             </Link>
           </div>
 
-          <div className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+          <div ref={statsRef} className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
             {data.supportInAction.stats.map((stat) => (
               <div key={stat.value} className="flex flex-col items-center text-center">
-                <span className="inline-flex h-[72px] w-[72px] items-center justify-center rounded-full border border-brand-primary/10 bg-white shadow-sm">
+                <span className="inline-flex h-24 w-24 items-center justify-center rounded-full border border-brand-primary/10 bg-white shadow-sm">
                   {stat.icon === 'members' && (
-                    <UsersRound className="h-8 w-8 text-[#62A93A]" strokeWidth={1.8} aria-hidden="true" />
+                    <UsersRound className="h-11 w-11 text-[#62A93A]" strokeWidth={1.8} aria-hidden="true" />
                   )}
                   {stat.icon === 'communities' && (
-                    <Handshake className="h-8 w-8 text-[#6BB8E8]" strokeWidth={1.8} aria-hidden="true" />
+                    <Handshake className="h-11 w-11 text-[#6BB8E8]" strokeWidth={1.8} aria-hidden="true" />
                   )}
                   {stat.icon === 'hours' && (
-                    <Clock className="h-8 w-8 text-[#F08C28]" strokeWidth={1.8} aria-hidden="true" />
+                    <Clock className="h-11 w-11 text-[#F08C28]" strokeWidth={1.8} aria-hidden="true" />
                   )}
                   {stat.icon === 'employment' && (
-                    <span className="relative inline-flex h-8 w-8 items-center justify-center text-[#62A93A]" aria-hidden="true">
-                      <FileText className="absolute right-0 top-0 h-6 w-6" strokeWidth={1.8} />
-                      <Handshake className="absolute bottom-0 left-0 h-5 w-5" strokeWidth={1.8} />
+                    <span className="relative inline-flex h-11 w-11 items-center justify-center text-[#62A93A]" aria-hidden="true">
+                      <FileText className="absolute right-0 top-0 h-8 w-8" strokeWidth={1.8} />
+                      <Handshake className="absolute bottom-0 left-0 h-7 w-7" strokeWidth={1.8} />
                     </span>
                   )}
                 </span>
                 <p className="mt-5 text-[2.75rem] font-extrabold leading-none tracking-tight text-[#15233A]">
-                  {stat.value}
+                  <CountUp value={stat.value} active={statsVisible} />
                 </p>
                 <p className="mt-3 max-w-[15rem] text-sm font-extrabold leading-snug text-[#15233A]">
                   {stat.label}
