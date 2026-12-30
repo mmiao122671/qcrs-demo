@@ -29,8 +29,8 @@
   },
   "timeline": {
     "eyebrow": "Our History",
-    "headline": "Nearly five decades of community leadership.",
-    "subheadline": "From a single group home on St. Peters Road to a network of residential and community supports across Prince Edward Island.",
+    "headline": "Built by community. Growing with community.",
+    "subheadline": "QCRS has evolved alongside the people and families we serve, always looking for more thoughtful ways to support belonging.",
     "items": [
       {
         "year": "1976",
@@ -85,7 +85,7 @@
       "name": "Main Office",
       "type": "Administrative office",
       "address": "39 Maypoint Road, Charlottetown, PE C1E 0H5",
-      "image": "/images/contact.jpg",
+      "image": "/images/mainoffice.jpg",
       "alt": "QCRS main office at 39 Maypoint Road in Charlottetown",
       "details": "Reception, administration and admissions coordination. Phone 902-566-4470 · officeadmin@qcrs.ca"
     },
@@ -94,7 +94,7 @@
       "name": "Community Supports Program (CSP)",
       "type": "Day & community supports",
       "address": "Inquiries via Main Office · 39 Maypoint Road, Charlottetown, PE",
-      "image": "/images/csp.jpg",
+      "image": "/images/mainoffice.jpg",
       "alt": "Participants and a support worker taking part in a Community Supports Program activity",
       "details": "Contact our main office at 902-566-4470 for current CSP location and program hours."
     },
@@ -103,14 +103,14 @@
         "id": "beach-view",
         "name": "Beach View",
         "type": "Group Home",
-        "image": "/images/group-homes.jpg",
+        "image": "/images/beachview.png",
         "alt": "Outdoor view associated with QCRS group home living"
       },
       {
         "id": "pioneer",
         "name": "Pioneer",
         "type": "Group Home",
-        "image": "/images/residential.jpg",
+        "image": "/images/pioneer.jpg",
         "alt": "QCRS residents and staff gathered outdoors"
       },
       {
@@ -124,77 +124,77 @@
         "id": "maypoint",
         "name": "Maypoint",
         "type": "Group Home",
-        "image": "/images/gallery-15.jpg",
+        "image": "/images/pioneer.jpg",
         "alt": "Community life photograph associated with QCRS residential homes"
       },
       {
         "id": "mitchell",
         "name": "Mitchell",
         "type": "Group Home",
-        "image": "/images/gallery-11.jpg",
+        "image": "/images/pioneer.jpg",
         "alt": "Community life photograph associated with QCRS residential homes"
       },
       {
         "id": "stonington",
         "name": "Stonington",
         "type": "Group Home",
-        "image": "/images/gallery-12.jpg",
+        "image": "/images/pioneer.jpg",
         "alt": "Community life photograph associated with QCRS residential homes"
       },
       {
         "id": "woodward",
         "name": "Woodward",
         "type": "Group Home",
-        "image": "/images/gallery-13.jpg",
+        "image": "/images/pioneer.jpg",
         "alt": "Community life photograph associated with QCRS residential homes"
       },
       {
         "id": "st-peters",
         "name": "St. Peter's",
         "type": "Group Home",
-        "image": "/images/history.jpg",
+        "image": "/images/pioneer.jpg",
         "alt": "Participants smiling together at a QCRS outdoor gathering"
       },
       {
         "id": "macquarrie",
         "name": "MacQuarrie",
         "type": "Group Home",
-        "image": "/images/gallery-14.jpg",
+        "image": "/images/pioneer.jpg",
         "alt": "Community life photograph associated with QCRS residential homes"
       },
       {
         "id": "34-parkman",
         "name": "34 Parkman",
         "type": "Group Home",
-        "image": "/images/gallery-10.jpg",
+        "image": "/images/pioneer.jpg",
         "alt": "Community life photograph associated with QCRS residential homes"
       },
       {
         "id": "36-parkman",
         "name": "36 Parkman",
         "type": "Group Home",
-        "image": "/images/gallery-2.jpg",
+        "image": "/images/pioneer.jpg",
         "alt": "Community life photograph associated with QCRS residential homes"
       },
       {
         "id": "hemlock",
         "name": "Hemlock",
         "type": "Small Options Home",
-        "image": "/images/small-options.jpg",
+        "image": "/images/pioneer.jpg",
         "alt": "Small Options home setting associated with QCRS"
       },
       {
         "id": "inkerman",
         "name": "Inkerman",
         "type": "Small Options Home",
-        "image": "/images/gallery-17.jpg",
+        "image": "/images/pioneer.jpg",
         "alt": "Community life photograph associated with QCRS residential homes"
       },
       {
         "id": "pioneer-apartment",
         "name": "Pioneer Apartment",
         "type": "Independent Living",
-        "image": "/images/independent-apartment.jpg",
+        "image": "/images/pioneer.jpg",
         "alt": "Independent apartment living setting associated with QCRS"
       }
     ],
