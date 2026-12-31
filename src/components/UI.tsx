@@ -44,7 +44,7 @@ export function SectionHeading({
       {eyebrow && (
         <p className={`eyebrow ${light ? 'text-brand-yellow' : 'text-brand-secondary'}`}>{eyebrow}</p>
       )}
-      <h2 className={`mt-3 text-[2rem] leading-[1.2] sm:text-[2.125rem] ${light ? 'text-white' : 'text-brand-primary'}`}>
+      <h2 className={`mt-3 text-[1.75rem] leading-[1.2] sm:text-[2.125rem] ${light ? 'text-white' : 'text-brand-primary'}`}>
         {headline}
       </h2>
       {subheadline && (

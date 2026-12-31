@@ -17,6 +17,8 @@ type HeroProps = {
   primaryCta?: HeroAction;
   secondaryCta?: HeroAction;
   compact?: boolean;
+  className?: string;
+  headlineClassName?: string;
 };
 
 function ActionButton({ action, primary }: { action: HeroAction; primary: boolean }) {
@@ -48,6 +50,8 @@ export default function Hero({
   primaryCta,
   secondaryCta,
   compact = false,
+  className = '',
+  headlineClassName = '',
 }: HeroProps) {
   const activeSlides = slides && slides.length > 0 ? slides : image ? [{ image, alt, position }] : [];
   const [index, setIndex] = useState(0);
@@ -66,7 +70,7 @@ export default function Hero({
       aria-label={headline}
       className={`relative isolate flex items-center overflow-hidden bg-brand-primary ${
         compact ? 'min-h-[420px] sm:min-h-[480px]' : 'min-h-[620px] sm:min-h-[660px] lg:min-h-[700px]'
-      }`}
+      } ${className}`}
     >
       <div className="absolute inset-0 -z-20 bg-brand-primary">
         {activeSlides.map((slide, i) => {
@@ -106,7 +110,7 @@ export default function Hero({
       <div className={`container-page relative z-10 ${compact ? 'py-16 sm:py-20' : 'py-20 sm:py-24 lg:py-28'}`}>
         <div className="max-w-2xl animate-fadeUp">
           <p className="eyebrow leading-relaxed text-brand-yellow">{eyebrow}</p>
-          <h1 className={`mt-4 max-w-[17ch] whitespace-pre-line text-white ${compact ? 'text-[2rem] sm:text-[2.125rem]' : 'text-[2rem] sm:text-[2.75rem] lg:text-5xl'}`}>
+          <h1 className={`mt-4 max-w-[17ch] whitespace-pre-line text-white ${headlineClassName || (compact ? 'text-[2rem] sm:text-[2.125rem]' : 'text-[2rem] sm:text-[2.75rem] lg:text-5xl')}`}>
             {headline}
           </h1>
           <p className="mt-6 max-w-[58ch] text-[1.0625rem] leading-[1.75] text-white/90 sm:text-lg">

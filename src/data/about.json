@@ -3,8 +3,9 @@
     "eyebrow": "About QCRS",
     "headline": "Supporting Independence, Belonging & Growth.",
     "subheadline": "Rooted in Prince Edward Island since 1976, QCRS partners with adults with intellectual disabilities to build lives rich in choice, connection and opportunity.",
-    "image": "/images/mission.jpg",
-    "alt": "Three adults smiling together outdoors on a wooden bench at a QCRS outing"
+    "image": "/images/mission-hero.jpg",
+    "position": "65% center",
+    "alt": "Two women sharing a conversation during a QCRS activity indoors"
   },
   "whoWeAre": {
     "eyebrow": "Who We Are",
@@ -16,15 +17,21 @@
     "valuesHeading": "The values behind our team approach",
     "valuesIntro": "Each person will receive supports and services through a client-centred team approach which emphasizes:",
     "values": [
-      { "title": "Accountability", "description": "We take responsibility for the quality, safety and follow-through of the supports we provide." },
-      { "title": "Open Communication", "description": "We listen closely and share information clearly with individuals, families and partners." },
-      { "title": "Positive Attitude", "description": "We approach each day with warmth, encouragement and belief in each person's potential." },
-      { "title": "Quality Service", "description": "We continually improve our programs to meet evolving needs and high standards." },
-      { "title": "Respect", "description": "We honour the dignity, rights and preferences of every individual we support." }
+      { "title": "Dignity", "description": "Every person is valued and heard.", "icon": "dignity" },
+      { "title": "Respect", "description": "We honour each person's rights, story and preferences.", "icon": "respect" },
+      { "title": "Inclusion", "description": "Everyone belongs in community life.", "icon": "inclusion" },
+      { "title": "Choice", "description": "People have a voice in decisions that affect them.", "icon": "choice" },
+      { "title": "Independence", "description": "Support builds confidence and possibility.", "icon": "independence" }
     ],
     "personCentred": {
-      "heading": "Our commitment to person-centred planning",
-      "body": "We see each client as an individual person. Each person has the opportunity for growth and shall be encouraged and supported in reaching his or her capacity; each person shall have a voice and shall be heard in the decisions and choices affecting his or her life; each person has the right to expect the supports and services needed to live a healthy, meaningful life; and each person shall be supported in their family relationships, community and friendships."
+      "heading": "Our commitment to Person-Centred Support",
+      "body": "We see each client as an individual person. Our team listens first, then works with each person and their family to provide support that reflects their goals, choices and place in the community.",
+      "highlights": [
+        { "title": "Person-Centred Support", "description": "Support reflects each person's strengths, needs and goals." },
+        { "title": "Individual Choice", "description": "Each person has a voice in decisions affecting their life." },
+        { "title": "Independence", "description": "Each person is encouraged to grow and reach their potential." },
+        { "title": "Community Participation", "description": "Family relationships, friendships and community life are supported." }
+      ]
     }
   },
   "timeline": {
@@ -69,7 +76,7 @@
       },
       {
         "year": "Today",
-        "title": "Still growing togethe",
+        "title": "Still growing together",
         "description": "QCRS continues to grow and adapt, supporting over 130 individuals through residential homes, community programs, respite and associate family partnerships."
       }
     ]
@@ -94,7 +101,7 @@
       "name": "Community Supports Program (CSP)",
       "type": "Day & community supports",
       "address": "Inquiries via Main Office · 39 Maypoint Road, Charlottetown, PE",
-      "image": "/images/mainoffice.jpg",
+      "image": "/images/csp2.jpg",
       "alt": "Participants and a support worker taking part in a Community Supports Program activity",
       "details": "Contact our main office at 902-566-4470 for current CSP location and program hours."
     },
