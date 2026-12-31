@@ -20,7 +20,7 @@ type HeroProps = {
 };
 
 function ActionButton({ action, primary }: { action: HeroAction; primary: boolean }) {
-  const cls = primary ? 'btn-primary' : 'btn-secondary';
+  const cls = `${primary ? 'btn-primary' : 'btn-secondary'} max-[420px]:w-full`;
   const inner = (
     <>
       {action.label}
@@ -65,7 +65,7 @@ export default function Hero({
     <section
       aria-label={headline}
       className={`relative isolate flex items-center overflow-hidden bg-brand-primary ${
-        compact ? 'min-h-[420px] sm:min-h-[480px]' : 'min-h-[620px] sm:min-h-[720px] lg:min-h-[820px]'
+        compact ? 'min-h-[420px] sm:min-h-[480px]' : 'min-h-[620px] sm:min-h-[660px] lg:min-h-[700px]'
       }`}
     >
       <div className="absolute inset-0 -z-20 bg-brand-primary">
@@ -103,17 +103,13 @@ export default function Hero({
       </div>
       <div className="hero-overlay absolute inset-0 -z-10" aria-hidden="true" />
 
-      {/* Decorative accent inspired by the QCRS sun */}
-      <div className="pointer-events-none absolute right-8 top-10 hidden h-28 w-28 rounded-full border-2 border-brand-yellow/25 lg:block" aria-hidden="true" />
-      <div className="pointer-events-none absolute right-16 top-18 hidden h-2 w-2 rounded-full bg-brand-yellow/60 lg:block" aria-hidden="true" />
-
       <div className={`container-page relative z-10 ${compact ? 'py-16 sm:py-20' : 'py-20 sm:py-24 lg:py-28'}`}>
         <div className="max-w-2xl animate-fadeUp">
-          <p className="eyebrow text-brand-yellow">{eyebrow}</p>
-          <h1 className="mt-4 text-4xl font-extrabold leading-[1.08] text-white sm:text-5xl lg:text-[3.65rem]">
+          <p className="eyebrow leading-relaxed text-brand-yellow">{eyebrow}</p>
+          <h1 className={`mt-4 max-w-[17ch] whitespace-pre-line text-white ${compact ? 'text-[2rem] sm:text-[2.125rem]' : 'text-[2rem] sm:text-[2.75rem] lg:text-5xl'}`}>
             {headline}
           </h1>
-          <p className="mt-5 max-w-xl text-base font-light leading-relaxed text-white/90 sm:text-lg">
+          <p className="mt-6 max-w-[58ch] text-[1.0625rem] leading-[1.75] text-white/90 sm:text-lg">
             {subheadline}
           </p>
           {(primaryCta || secondaryCta) && (
@@ -126,8 +122,8 @@ export default function Hero({
       </div>
 
       {slides && slides.length > 1 && (
-        <div className="container-page absolute bottom-6 left-0 right-0 z-20 flex items-center justify-between">
-          <div className="flex items-center gap-2" role="group" aria-label="Slideshow controls">
+        <div className="container-page absolute bottom-4 left-0 right-0 z-20 flex items-center justify-between sm:bottom-6">
+          <div className="flex items-center" role="group" aria-label="Slideshow controls">
             {slides.map((slide, i) => (
               <button
                 key={slide.image}
@@ -135,10 +131,15 @@ export default function Hero({
                 onClick={() => setIndex(i)}
                 aria-label={`${t('slide')} ${i + 1} ${t('of')} ${slides.length}`}
                 aria-current={i === index ? 'true' : undefined}
-                className={`h-3 rounded-full transition-all duration-300 ${
-                  i === index ? 'w-9 bg-brand-yellow' : 'w-3 bg-white/60 hover:bg-white'
-                }`}
-              />
+                className="inline-flex h-11 w-11 items-center justify-center rounded-full"
+              >
+                <span
+                  aria-hidden="true"
+                  className={`h-2.5 rounded-full transition-all duration-300 ${
+                    i === index ? 'w-8 bg-brand-yellow' : 'w-2.5 bg-white/65 hover:bg-white'
+                  }`}
+                />
+              </button>
             ))}
           </div>
           <button

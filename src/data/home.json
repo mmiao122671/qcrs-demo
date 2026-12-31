@@ -1,10 +1,10 @@
 {
   "hero": {
     "eyebrow": "Under One Roof · A Community Where Everyone Belongs",
-    "headline": "A Place to Belong. A Community to Grow.",
+    "headline": "A Place to Belong.\nA Community to Grow.",
     "subheadline": "At Queens County Residential Services, we believe everyone deserves the opportunity to live, learn, grow and participate in their community.",
     "primaryCta": { "label": "Explore Our Programs", "to": "/programs" },
-    "secondaryCta": { "label": "Join Our Team", "to": "/careers" },
+    "secondaryCta": { "label": "About QCRS", "to": "/about" },
     "slides": [
       {
         "image": "/images/hero-slide-3.jpg",
@@ -39,23 +39,23 @@
     "body": "For nearly 50 years, Queens County Residential Services Inc. has partnered with adults with intellectual disabilities, their families and the community of Prince Edward Island. We provide person-centred residential and community supports that promote choice, independence, dignity and a genuine sense of belonging.",
     "pillars": [
       {
-        "title": "Person-centred support",
-        "description": "Plans built around each individual's strengths, preferences and goals.",
+        "title": "Person-Centred Support",
+        "description": "Plans shaped around each person's strengths, preferences and goals.",
         "icon": "heart"
       },
       {
-        "title": "Individual choice and independence",
-        "description": "Supporting people to make decisions and live as independently as they choose.",
+        "title": "Individual Choice",
+        "description": "Supporting people to make decisions about their own lives.",
         "icon": "compass"
       },
       {
-        "title": "Community inclusion",
-        "description": "Opening doors to friendships, work, recreation and neighbourhood life.",
+        "title": "Community Inclusion",
+        "description": "Creating opportunities for friendship, recreation and neighbourhood life.",
         "icon": "users"
       },
       {
-        "title": "Personal growth",
-        "description": "Encouraging lifelong learning, new skills and confidence.",
+        "title": "Personal Growth",
+        "description": "Encouraging learning, new skills and greater confidence.",
         "icon": "sparkles"
       }
     ]
@@ -69,7 +69,7 @@
       {
         "title": "Community Supports Program",
         "kicker": "Live, learn & participate",
-        "description": "Day programs, life-long learning, community access, employment preparation and supported apartment living — shaped around each person's choices.",
+        "description": "Learning, community activities and employment support shaped around each person's choices.",
         "image": "/images/csp.jpg",
         "alt": "QCRS participants and a support worker working together on a creative activity",
         "to": "/programs#community-supports-program"
@@ -77,7 +77,7 @@
       {
         "title": "Residential Programs",
         "kicker": "A home to call your own",
-        "description": "Group homes, small options homes and Life Bridge housing offering stability, warm support and community connection for adults 18+.",
+        "description": "Welcoming homes with person-centred support, stability and community connection for adults 18+.",
         "image": "/images/residential.jpg",
         "alt": "A group of QCRS residents and staff enjoying an outdoor outing together",
         "to": "/programs#group-homes"
@@ -89,18 +89,24 @@
     "headline": "Our values show up in the everyday.",
     "subheadline": "These five commitments shape how we work with individuals, families and one another.",
     "items": [
-      { "title": "Choice", "description": "People lead decisions about their own lives." },
-      { "title": "Dignity", "description": "Every person is met with respect and care." },
-      { "title": "Independence", "description": "Support builds confidence and possibility." },
-      { "title": "Personal Growth", "description": "Learning and new experiences are for everyone." },
-      { "title": "Community Inclusion", "description": "Belonging happens when everyone can take part." }
+      { "title": "Dignity", "description": "Every person deserves to be valued and heard.", "icon": "dignity" },
+      { "title": "Respect", "description": "We listen with care and honour each person's story.", "icon": "respect" },
+      { "title": "Inclusion", "description": "Everyone belongs and can take part in community life.", "icon": "inclusion" },
+      { "title": "Choice", "description": "People lead decisions about their own lives.", "icon": "choice" },
+      { "title": "Person-Centred Support", "description": "Support begins with each person's goals and strengths.", "icon": "person-centred" }
     ]
   },
   "stories": {
     "eyebrow": "People at the Centre",
     "headline": "QCRS is about people, not just programs.",
-    "body": "Behind every support plan is a person with dreams, routines, favourite songs, family ties and a place in this community. This space is reserved for stories and portraits shared with explicit, ongoing consent from the individuals and their families.",
-    "consentNote": "We are currently preparing consent-approved participant stories and portraits for this section. Until then, we invite you to meet the people who make QCRS possible and explore the programs that support them.",
+    "body": "We support adults with intellectual disabilities to build meaningful lives, make their own choices and feel at home in their community.",
+    "highlights": [
+      "Personal Dignity",
+      "Individual Choice",
+      "Independence",
+      "Meaningful Relationships",
+      "Community Participation"
+    ],
     "galleryIntro": "A glimpse of community life at QCRS",
     "video": {
       "src": "/videos/life-in-csp.mp4",
@@ -110,7 +116,7 @@
     "gallery": [
       { "image": "/images/gallery-7.jpg", "alt": "Three people smiling together while apple picking in an orchard" }
     ],
-    "cta": { "label": "Meet Our Team", "to": "/team" }
+    "cta": { "label": "Learn More About QCRS", "to": "/about" }
   },
   "supportInAction": {
     "headline": "Your support in action",

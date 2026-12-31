@@ -44,11 +44,11 @@ export function SectionHeading({
       {eyebrow && (
         <p className={`eyebrow ${light ? 'text-brand-yellow' : 'text-brand-secondary'}`}>{eyebrow}</p>
       )}
-      <h2 className={`mt-3 text-3xl font-extrabold leading-tight sm:text-4xl ${light ? 'text-white' : 'text-brand-primary'}`}>
+      <h2 className={`mt-3 text-[2rem] leading-[1.2] sm:text-[2.125rem] ${light ? 'text-white' : 'text-brand-primary'}`}>
         {headline}
       </h2>
       {subheadline && (
-        <p className={`mt-4 text-base leading-relaxed sm:text-lg ${light ? 'text-white/85' : 'text-brand-ink/75'}`}>
+        <p className={`mt-4 max-w-[62ch] text-[1.0625rem] leading-[1.75] ${align === 'center' ? 'mx-auto' : ''} ${light ? 'text-white/85' : 'text-brand-ink/75'}`}>
           {subheadline}
         </p>
       )}
@@ -90,8 +90,8 @@ export function DecorativeSun({ className = '' }: { className?: string }) {
       aria-hidden="true"
       className={className}
     >
-      <circle cx="60" cy="60" r="26" fill="#F6C928" fillOpacity="0.3" />
-      <circle cx="60" cy="60" r="16" fill="#F6C928" />
+      <circle cx="60" cy="60" r="26" fill="#F2CB35" fillOpacity="0.3" />
+      <circle cx="60" cy="60" r="16" fill="#F2CB35" />
       {[0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map((deg) => (
         <line
           key={deg}
@@ -99,7 +99,7 @@ export function DecorativeSun({ className = '' }: { className?: string }) {
           y1="12"
           x2="60"
           y2="25"
-          stroke="#F6C928"
+          stroke="#F2CB35"
           strokeWidth="3"
           strokeLinecap="round"
           transform={`rotate(${deg} 60 60)`}
@@ -112,8 +112,8 @@ export function DecorativeSun({ className = '' }: { className?: string }) {
 export function IconBubble({ name, className = '' }: { name: IconName; className?: string }) {
   const Icon = iconMap[name];
   return (
-    <span className={`inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-brand-yellow/90 text-brand-primary ${className}`}>
-      <Icon className="h-6 w-6" aria-hidden="true" />
+    <span className={`inline-flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-brand-yellow text-brand-primary ${className}`}>
+      <Icon className="h-7 w-7" strokeWidth={1.8} aria-hidden="true" />
     </span>
   );
 }

@@ -1,42 +1,45 @@
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
   :root {
-    --brand-primary: #003B8E;
-    --brand-secondary: #1688BB;
-    --brand-yellow: #F6C928;
-    --brand-ink: #263445;
-    --brand-light-blue: #EAF2FF;
-    --brand-pale-yellow: #FFF8D6;
+    --brand-primary: #0866A9;
+    --brand-secondary: #0866A9;
+    --brand-green: #43B02A;
+    --brand-yellow: #F2CB35;
+    --brand-ink: #26364A;
+    --brand-light-blue: #F0F5FF;
+    --brand-pale-yellow: #FFFBE5;
   }
 
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 6rem;
+    scroll-padding-top: 5.5rem;
   }
 
   body {
-    @apply bg-white text-brand-ink font-sans antialiased;
+    @apply bg-white font-sans text-brand-ink antialiased;
+    font-size: 1.0625rem;
+    line-height: 1.75;
+    font-kerning: normal;
     text-rendering: optimizeLegibility;
   }
 
   *:focus-visible {
-    outline: 3px solid #F6C928;
+    outline: 3px solid var(--brand-yellow);
     outline-offset: 3px;
-    border-radius: 4px;
+    box-shadow: 0 0 0 2px var(--brand-primary);
   }
 
   h1, h2, h3, h4 {
-    @apply font-display tracking-tight;
+    @apply font-display font-bold leading-tight tracking-[-0.02em];
+    text-wrap: balance;
   }
 
   ::selection {
-    background: #F6C928;
-    color: #003B8E;
+    background: var(--brand-yellow);
+    color: var(--brand-ink);
   }
 }
 
@@ -48,10 +51,10 @@
   .hero-overlay {
     background: linear-gradient(
       90deg,
-      rgba(0, 30, 82, 0.95) 0%,
-      rgba(0, 48, 118, 0.88) 36%,
-      rgba(0, 59, 142, 0.55) 68%,
-      rgba(0, 59, 142, 0.14) 100%
+      rgba(8, 102, 169, 0.96) 0%,
+      rgba(8, 102, 169, 0.88) 38%,
+      rgba(8, 102, 169, 0.52) 70%,
+      rgba(8, 102, 169, 0.16) 100%
     );
   }
 
@@ -59,35 +62,39 @@
     .hero-overlay {
       background: linear-gradient(
         90deg,
-        rgba(0, 30, 82, 0.94) 0%,
-        rgba(0, 48, 118, 0.86) 55%,
-        rgba(0, 59, 142, 0.42) 100%
+        rgba(8, 102, 169, 0.95) 0%,
+        rgba(8, 102, 169, 0.86) 58%,
+        rgba(8, 102, 169, 0.58) 100%
       );
     }
   }
 
   .eyebrow {
-    @apply text-xs font-extrabold uppercase tracking-[0.18em];
+    @apply text-xs font-bold uppercase tracking-[0.16em] sm:text-[0.8125rem];
+  }
+
+  .body-copy {
+    @apply text-[1.0625rem] leading-[1.75] text-brand-ink/80;
   }
 
   .card-base {
-    @apply rounded-3xl bg-white shadow-card border border-brand-primary/5;
+    @apply rounded-3xl border border-brand-primary/10 bg-white shadow-card;
   }
 
   .btn-primary {
-    @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-brand-yellow px-7 py-3 text-sm font-bold text-brand-ink shadow-sm transition duration-200 hover:-translate-y-0.5 hover:bg-[#ffd544] hover:shadow-lift;
+    @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-brand-yellow px-7 py-3 text-[0.9375rem] font-semibold text-brand-ink shadow-sm transition duration-200 hover:-translate-y-0.5 hover:bg-[#F5D55A] hover:shadow-lift active:translate-y-0;
   }
 
   .btn-secondary {
-    @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full border-2 border-white/80 bg-white/10 px-7 py-3 text-sm font-bold text-white backdrop-blur-sm transition duration-200 hover:-translate-y-0.5 hover:bg-white hover:text-brand-primary;
+    @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full border-2 border-white/85 bg-brand-primary/20 px-7 py-3 text-[0.9375rem] font-semibold text-white transition duration-200 hover:-translate-y-0.5 hover:bg-white hover:text-brand-primary active:translate-y-0;
   }
 
   .btn-outline {
-    @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full border-2 border-brand-primary px-7 py-3 text-sm font-bold text-brand-primary transition duration-200 hover:-translate-y-0.5 hover:bg-brand-primary hover:text-white;
+    @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full border-2 border-brand-primary px-7 py-3 text-[0.9375rem] font-semibold text-brand-primary transition duration-200 hover:-translate-y-0.5 hover:bg-brand-primary hover:text-white active:translate-y-0;
   }
 
   .btn-ghost {
-    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full px-4 py-2 text-sm font-bold text-brand-primary transition duration-200 hover:bg-brand-light-blue;
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full px-4 py-2 text-[0.9375rem] font-semibold text-brand-primary transition duration-200 hover:bg-brand-light-blue;
   }
 
   .section-pad {
@@ -95,7 +102,7 @@
   }
 
   .sun-dots {
-    background-image: radial-gradient(rgba(246, 201, 40, 0.35) 1.5px, transparent 1.5px);
+    background-image: radial-gradient(rgba(242, 203, 53, 0.35) 1.5px, transparent 1.5px);
     background-size: 22px 22px;
   }
 }

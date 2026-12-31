@@ -5,22 +5,23 @@ export default {
     extend: {
       colors: {
         brand: {
-          primary: '#003B8E',
-          secondary: '#1688BB',
-          yellow: '#F6C928',
-          ink: '#263445',
-          'light-blue': '#EAF2FF',
-          'pale-yellow': '#FFF8D6',
+          primary: '#0866A9',
+          secondary: '#0866A9',
+          green: '#43B02A',
+          yellow: '#F2CB35',
+          ink: '#26364A',
+          'light-blue': '#F0F5FF',
+          'pale-yellow': '#FFFBE5',
         },
       },
       fontFamily: {
-        sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],
-        display: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+        sans: ['"Open Sans"', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],
+        display: ['Montserrat', '"Open Sans"', 'system-ui', 'sans-serif'],
       },
       boxShadow: {
-        soft: '0 10px 30px -12px rgba(0, 59, 142, 0.14)',
-        card: '0 4px 24px -6px rgba(0, 59, 142, 0.10)',
-        lift: '0 20px 45px -18px rgba(0, 59, 142, 0.22)',
+        soft: '0 10px 30px -12px rgba(8, 102, 169, 0.14)',
+        card: '0 4px 24px -8px rgba(8, 102, 169, 0.10)',
+        lift: '0 20px 45px -18px rgba(8, 102, 169, 0.24)',
       },
       borderRadius: {
         '4xl': '2rem',

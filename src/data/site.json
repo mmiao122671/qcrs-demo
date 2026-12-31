@@ -26,10 +26,15 @@
     { "label": "Home", "to": "/" },
     { "label": "About Us", "to": "/about" },
     { "label": "Programs", "to": "/programs" },
-    { "label": "Admissions", "to": "/admissions" },
     { "label": "Our Team", "to": "/team" },
     { "label": "Careers", "to": "/careers" },
     { "label": "Contact Us", "to": "/contact" }
+  ],
+  "programLinks": [
+    { "label": "All Programs", "to": "/programs" },
+    { "label": "Community Supports Program", "to": "/programs#community-supports-program" },
+    { "label": "Residential Programs", "to": "/programs#group-homes" },
+    { "label": "Admissions", "to": "/admissions" }
   ],
   "donate": {
     "label": "Donate",

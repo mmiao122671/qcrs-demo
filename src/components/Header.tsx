@@ -1,8 +1,22 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import { Heart, Menu, X } from 'lucide-react';
+import { ChevronDown, Heart, Menu, X } from 'lucide-react';
 import site from '../data/site.json';
 import { t } from '../data/strings';
+
+const desktopNavClass = ({ isActive }: { isActive: boolean }) =>
+  `inline-flex min-h-[44px] items-center gap-1.5 rounded-xl px-3 py-2 text-sm font-semibold transition-colors ${
+    isActive
+      ? 'bg-brand-light-blue text-brand-primary'
+      : 'text-brand-ink/80 hover:bg-brand-light-blue hover:text-brand-primary'
+  }`;
+
+const mobileNavClass = ({ isActive }: { isActive: boolean }) =>
+  `flex min-h-[48px] items-center rounded-xl px-4 text-base font-semibold transition-colors ${
+    isActive
+      ? 'bg-brand-light-blue text-brand-primary'
+      : 'text-brand-ink/85 hover:bg-brand-light-blue hover:text-brand-primary'
+  }`;
 
 export default function Header() {
   const [open, setOpen] = useState(false);
@@ -29,79 +43,110 @@ export default function Header() {
       >
         {t('skipToContent')}
       </a>
-      <div className="container-page flex h-[76px] items-center justify-between gap-4 lg:h-[88px]">
+      <div className="container-page flex h-[68px] items-center justify-between gap-4 lg:h-[76px]">
         <Link to="/" className="flex shrink-0 items-center rounded-lg" aria-label={`${site.name} — Home`}>
           <img
             src={site.logo}
             alt={site.name}
-            className="h-11 w-auto sm:h-12 lg:h-14"
-            width={340}
-            height={58}
+            className="h-10 w-auto sm:h-11 lg:h-12"
+            width={540}
+            height={120}
           />
         </Link>
 
-        <nav aria-label="Primary navigation" className="hidden items-center gap-1 xl:flex">
-          {site.navigation.map((item) => (
-            <NavLink
-              key={item.to}
-              to={item.to}
-              end={item.to === '/'}
-              className={({ isActive }) =>
-                `inline-flex min-h-[44px] items-center rounded-full px-3.5 py-2 text-[14px] font-semibold transition-colors ${
-                  isActive ? 'bg-brand-light-blue text-brand-primary' : 'text-brand-primary/90 hover:bg-brand-light-blue/70 hover:text-brand-primary'
-                }`
-              }
-            >
-              {item.label}
-            </NavLink>
-          ))}
+        <nav aria-label="Primary navigation" className="hidden items-center gap-0.5 lg:flex">
+          {site.navigation.map((item) =>
+            item.to === '/programs' ? (
+              <div key={item.to} className="group relative">
+                <NavLink to={item.to} className={desktopNavClass}>
+                  {item.label}
+                  <ChevronDown
+                    className="h-3.5 w-3.5 transition-transform duration-200 group-hover:rotate-180 group-focus-within:rotate-180"
+                    aria-hidden="true"
+                  />
+                </NavLink>
+                <div className="invisible absolute left-0 top-full w-72 translate-y-2 pt-3 opacity-0 transition duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
+                  <div className="rounded-2xl border border-brand-primary/10 bg-white p-2 shadow-lift">
+                    <p className="px-3 pb-2 pt-2 text-xs font-bold uppercase tracking-[0.14em] text-brand-ink/55">
+                      Programs & admissions
+                    </p>
+                    {site.programLinks.map((link) => (
+                      <Link
+                        key={link.to}
+                        to={link.to}
+                        className="flex min-h-[44px] items-center rounded-xl px-3 text-sm font-semibold text-brand-ink/80 transition-colors hover:bg-brand-light-blue hover:text-brand-primary"
+                      >
+                        {link.label}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            ) : (
+              <NavLink key={item.to} to={item.to} end={item.to === '/'} className={desktopNavClass}>
+                {item.label}
+              </NavLink>
+            )
+          )}
+          <NavLink to={site.donate.to} className={desktopNavClass}>
+            <Heart className="h-4 w-4" aria-hidden="true" />
+            {t('donate')}
+          </NavLink>
         </nav>
 
-        <div className="flex items-center gap-2">
-          <Link to={site.donate.to} className="btn-primary hidden min-h-[44px] px-6 sm:inline-flex">
-            <Heart className="h-4 w-4 fill-current" aria-hidden="true" />
-            {t('donate')}
-          </Link>
-          <button
-            type="button"
-            onClick={() => setOpen((v) => !v)}
-            aria-expanded={open}
-            aria-controls="mobile-navigation"
-            aria-label={open ? t('closeMenu') : t('openMenu')}
-            className="inline-flex h-11 w-11 items-center justify-center rounded-full text-brand-primary transition-colors hover:bg-brand-light-blue xl:hidden"
-          >
-            {open ? <X className="h-6 w-6" aria-hidden="true" /> : <Menu className="h-6 w-6" aria-hidden="true" />}
-          </button>
-        </div>
+        <button
+          type="button"
+          onClick={() => setOpen((v) => !v)}
+          aria-expanded={open}
+          aria-controls="mobile-navigation"
+          aria-label={open ? t('closeMenu') : t('openMenu')}
+          className="inline-flex h-11 w-11 items-center justify-center rounded-full text-brand-primary transition-colors hover:bg-brand-light-blue lg:hidden"
+        >
+          {open ? <X className="h-6 w-6" aria-hidden="true" /> : <Menu className="h-6 w-6" aria-hidden="true" />}
+        </button>
       </div>
 
       {open && (
-        <div id="mobile-navigation" className="border-t border-brand-primary/10 bg-white shadow-lift xl:hidden">
-          <nav aria-label="Mobile navigation" className="container-page py-5">
-            <div className="mb-4 flex items-center justify-between border-b border-brand-primary/10 pb-4">
-              <img src={site.logo} alt={site.name} className="h-11 w-auto" />
-            </div>
+        <div
+          id="mobile-navigation"
+          className="max-h-[calc(100vh-68px)] overflow-y-auto border-t border-brand-primary/10 bg-white shadow-lift lg:hidden"
+        >
+          <nav aria-label="Mobile navigation" className="container-page py-4">
             <ul className="space-y-1">
               {site.navigation.map((item) => (
                 <li key={item.to}>
-                  <NavLink
-                    to={item.to}
-                    end={item.to === '/'}
-                    className={({ isActive }) =>
-                      `flex min-h-[48px] items-center rounded-2xl px-4 text-base font-semibold text-brand-primary ${
-                        isActive ? 'bg-brand-light-blue' : 'hover:bg-brand-light-blue/70'
-                      }`
-                    }
-                  >
-                    {item.label}
-                  </NavLink>
+                  {item.to === '/programs' ? (
+                    <details className="group rounded-xl">
+                      <summary className="flex min-h-[48px] cursor-pointer list-none items-center justify-between rounded-xl px-4 text-base font-semibold text-brand-ink/85 transition-colors hover:bg-brand-light-blue hover:text-brand-primary [&::-webkit-details-marker]:hidden">
+                        <span>{item.label}</span>
+                        <ChevronDown className="h-4 w-4 transition-transform group-open:rotate-180" aria-hidden="true" />
+                      </summary>
+                      <div className="ml-4 mt-1 space-y-1 border-l-2 border-brand-light-blue pl-3">
+                        {site.programLinks.map((link) => (
+                          <Link
+                            key={link.to}
+                            to={link.to}
+                            className="flex min-h-[44px] items-center rounded-xl px-3 text-sm font-semibold text-brand-ink/75 transition-colors hover:bg-brand-light-blue hover:text-brand-primary"
+                          >
+                            {link.label}
+                          </Link>
+                        ))}
+                      </div>
+                    </details>
+                  ) : (
+                    <NavLink to={item.to} end={item.to === '/'} className={mobileNavClass}>
+                      {item.label}
+                    </NavLink>
+                  )}
                 </li>
               ))}
+              <li className="mt-2 border-t border-brand-primary/10 pt-2">
+                <NavLink to={site.donate.to} className={mobileNavClass}>
+                  <Heart className="mr-2 h-4 w-4" aria-hidden="true" />
+                  {t('donate')}
+                </NavLink>
+              </li>
             </ul>
-            <Link to={site.donate.to} className="btn-primary mt-4 w-full">
-              <Heart className="h-4 w-4 fill-current" aria-hidden="true" />
-              {t('donate')}
-            </Link>
           </nav>
         </div>
       )}

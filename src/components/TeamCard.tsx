@@ -22,9 +22,9 @@ function initials(name: string) {
 }
 
 const palette = [
-  'from-[#EAF2FF] to-[#D4E6FF] text-[#003B8E]',
-  'from-[#FFF8D6] to-[#FDECA3] text-[#003B8E]',
-  'from-[#E2F3FA] to-[#C7E8F6] text-[#003B8E]',
+  'from-[#F0F5FF] to-[#D9E8FA] text-[#0866A9]',
+  'from-[#FFFBE5] to-[#FDECA3] text-[#0866A9]',
+  'from-[#E2F3FA] to-[#C7E8F6] text-[#0866A9]',
 ];
 
 export default function TeamCard({ member, index = 0 }: { member: TeamMember; index?: number }) {
