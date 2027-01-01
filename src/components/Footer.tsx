@@ -55,11 +55,6 @@ export default function Footer() {
                   <Heart className="h-4 w-4" aria-hidden="true" /> {t('donate')}
                 </Link>
               </li>
-              <li>
-                <Link to="/admissions" className="inline-flex min-h-[44px] items-center text-sm font-semibold text-white/85 transition hover:text-white hover:underline">
-                  Admissions
-                </Link>
-              </li>
               {site.footerLinks.map((item) => (
                 <li key={item.to}>
                   <Link to={item.to} className="inline-flex min-h-[44px] items-center text-sm font-semibold text-white/85 transition hover:text-white hover:underline">
